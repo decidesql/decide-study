@@ -1,0 +1,9 @@
+# The offline analyses and the paper's generators (Python 3.12). Versions as used for the paper.
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==24.0.0
+duckdb==1.5.3
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.0
+pyyaml==6.0.3

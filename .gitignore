@@ -1,0 +1,12 @@
+# the data release (fetched and unpacked separately; see DATA.md) and local outputs
+/study/results/
+/study/data/
+/downloads/
+/out/
+/work/
+/release/*.tar.gz
+__pycache__/
+.DS_Store
+.env
+study/.env
+/maint/local/

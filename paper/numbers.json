@@ -1,0 +1,3092 @@
+{
+ "DbReplayVehicles": {
+  "text": "$7\\times 10^{-5}$",
+  "value": 7.340193674532092e-05,
+  "source": "db_check/db_check.json",
+  "how": "max |SQL - offline| answer probability, Vehicles"
+ },
+ "DbReplayMovies": {
+  "text": "$2\\times 10^{-16}$",
+  "value": 2.220446049250313e-16,
+  "source": "db_check/db_check.json",
+  "how": "max |SQL - offline| answer probability, Movies"
+ },
+ "DbLiveCalls": {
+  "text": "308",
+  "value": 308,
+  "source": "db_check/db_check.json",
+  "how": "decision-model calls of a new question over 15 vehicles"
+ },
+ "DbLiveSeconds": {
+  "text": "22",
+  "value": 21.85,
+  "source": "db_check/db_check.json",
+  "how": "seconds of that run"
+ },
+ "DbRerunCalls": {
+  "text": "0",
+  "value": 0,
+  "source": "db_check/db_check.json",
+  "how": "calls when the query is rerun"
+ },
+ "StatVehiclesItemsS": {
+  "text": "5,968",
+  "value": 5968,
+  "source": "data/bench/nhtsa.duckdb",
+  "how": "complaint rows in tier S"
+ },
+ "StatVehiclesRootsS": {
+  "text": "300",
+  "value": 300,
+  "source": "data/bench/nhtsa.duckdb",
+  "how": "root entities in tier S"
+ },
+ "StatVehiclesItemsM": {
+  "text": "80,583",
+  "value": 80583,
+  "source": "data/bench/nhtsa.duckdb",
+  "how": "complaint rows in tier M"
+ },
+ "StatVehiclesRootsM": {
+  "text": "3,000",
+  "value": 3000,
+  "source": "data/bench/nhtsa.duckdb",
+  "how": "root entities in tier M"
+ },
+ "StatMoviesItemsS": {
+  "text": "9,800",
+  "value": 9800,
+  "source": "data/bench/movies.duckdb",
+  "how": "review rows in tier S"
+ },
+ "StatMoviesRootsS": {
+  "text": "500",
+  "value": 500,
+  "source": "data/bench/movies.duckdb",
+  "how": "root entities in tier S"
+ },
+ "StatMoviesItemsM": {
+  "text": "97,923",
+  "value": 97923,
+  "source": "data/bench/movies.duckdb",
+  "how": "review rows in tier M"
+ },
+ "StatMoviesRootsM": {
+  "text": "5,000",
+  "value": 5000,
+  "source": "data/bench/movies.duckdb",
+  "how": "root entities in tier M"
+ },
+ "StatProductsItemsS": {
+  "text": "9,460",
+  "value": 9460,
+  "source": "data/bench/products.duckdb",
+  "how": "review rows in tier S"
+ },
+ "StatProductsRootsS": {
+  "text": "1,250",
+  "value": 1250,
+  "source": "data/bench/products.duckdb",
+  "how": "root entities in tier S"
+ },
+ "StatProductsItemsM": {
+  "text": "55,742",
+  "value": 55742,
+  "source": "data/bench/products.duckdb",
+  "how": "review rows in tier M"
+ },
+ "StatProductsRootsM": {
+  "text": "7,500",
+  "value": 7500,
+  "source": "data/bench/products.duckdb",
+  "how": "root entities in tier M"
+ },
+ "StatRootsRatioMin": {
+  "text": "six",
+  "value": 6.0,
+  "source": "data/bench/*.duckdb",
+  "how": "min over domains of tier M roots / tier S roots"
+ },
+ "StatRootsRatioMax": {
+  "text": "ten",
+  "value": 10.0,
+  "source": "data/bench/*.duckdb",
+  "how": "max over domains of tier M roots / tier S roots"
+ },
+ "StatRootsSMin": {
+  "text": "300",
+  "value": 300,
+  "source": "data/bench/*.duckdb",
+  "how": "fewest tier S roots of a domain"
+ },
+ "StatRootsSMax": {
+  "text": "1,250",
+  "value": 1250,
+  "source": "data/bench/*.duckdb",
+  "how": "most tier S roots of a domain"
+ },
+ "CalRawEceMin": {
+  "text": "0.018",
+  "value": 0.01757174591069547,
+  "source": "pilot/noul.csv",
+  "how": "min over suites and models of the mean raw ECE"
+ },
+ "CalRawEceMax": {
+  "text": "0.201",
+  "value": 0.20069262913407054,
+  "source": "pilot/noul.csv",
+  "how": "max over suites and models of the mean raw ECE"
+ },
+ "CalSuites": {
+  "text": "five",
+  "value": 5,
+  "source": "pilot/noul.csv",
+  "how": "suites in the calibration study whose runs finished (the two DecideBench tiers excluded)"
+ },
+ "CalDecisions": {
+  "text": "245,856",
+  "value": 245856,
+  "source": "pilot/noul.csv",
+  "how": "labeled decisions over those suites and models"
+ },
+ "CalUnrelatedDiff": {
+  "text": "0.003",
+  "value": 0.002743434924180055,
+  "source": "pilot/recal.csv",
+  "how": "largest |change| of a cell of Table calibration when only the three suites unrelated to DecideBench are used"
+ },
+ "CalEcePlattFifty": {
+  "text": "0.026",
+  "value": 0.02588499845235871,
+  "source": "pilot/recal.csv",
+  "how": "mean ECE after Platt on 50 stratified labels, over suites, models, questions, draws"
+ },
+ "CalEcePlattHundred": {
+  "text": "0.020",
+  "value": 0.02044029746375032,
+  "source": "pilot/recal.csv",
+  "how": "mean ECE after Platt on 100 stratified labels, over suites, models, questions, draws"
+ },
+ "CalEcePlattTwoHundred": {
+  "text": "0.017",
+  "value": 0.017440164144180117,
+  "source": "pilot/recal.csv",
+  "how": "mean ECE after Platt on 200 stratified labels, over suites, models, questions, draws"
+ },
+ "CalEceIsoFifty": {
+  "text": "0.028",
+  "value": 0.02799494127841029,
+  "source": "pilot/recal.csv",
+  "how": "mean ECE after isotonic regression on 50 stratified labels, over suites, models, questions, draws"
+ },
+ "CalEceIsoTwoHundred": {
+  "text": "0.018",
+  "value": 0.017575166515131746,
+  "source": "pilot/recal.csv",
+  "how": "mean ECE after isotonic regression on 200 stratified labels, over suites, models, questions, draws"
+ },
+ "PackFlipsFlash": {
+  "text": "10\\%",
+  "value": 0.1,
+  "source": "pilot/packing.csv",
+  "how": "max share of decisions flipped by packing, pplx-flash"
+ },
+ "PackFlipsElephant": {
+  "text": "0.2\\%",
+  "value": 0.0017567567567567,
+  "source": "pilot/packing.csv",
+  "how": "max share flipped by packing, elephant-1"
+ },
+ "PackFlipsPplxMin": {
+  "text": "1\\%",
+  "value": 0.01275,
+  "source": "pilot/packing.csv",
+  "how": "min share flipped, pplx-decider"
+ },
+ "PackFlipsPplxMax": {
+  "text": "6\\%",
+  "value": 0.0627027027027027,
+  "source": "pilot/packing.csv",
+  "how": "max share flipped, pplx-decider"
+ },
+ "PackFlipsFlashForty": {
+  "text": "46\\%",
+  "value": 0.463625,
+  "source": "rev1/stats/q1_packing.csv",
+  "how": "max share of pplx-flash decisions flipped with all 37-40 questions of a text in one request"
+ },
+ "PackVehPplx": {
+  "text": "0.2\\%",
+  "value": 0.0015080428954423,
+  "source": "decisions/packing_s.csv",
+  "how": "Vehicles S, max over atoms of the share of decisions whose side of 0.5 changes, pplx-decider-v1.2, packed vs isolated"
+ },
+ "PackVehFlash": {
+  "text": "1.1\\%",
+  "value": 0.0107238605898123,
+  "source": "decisions/packing_s.csv",
+  "how": "Vehicles S, max over atoms of the share of decisions whose side of 0.5 changes, pplx-decider-flash-v1.2, packed vs isolated"
+ },
+ "CostDMTokMin": {
+  "text": "71",
+  "value": 71.47541650708541,
+  "source": "cost/cost_s.csv",
+  "how": "pplx packed: min input tokens per decision"
+ },
+ "CostDMTokMax": {
+  "text": "262",
+  "value": 261.61362983531217,
+  "source": "cost/cost_s.csv",
+  "how": "any DM packed: max input tokens per decision"
+ },
+ "CostDMMsPerDecision": {
+  "text": "26",
+  "value": 26.423142857142857,
+  "source": "cost/cost_s.csv",
+  "how": "pplx-decider, Vehicles, packed: median server ms per request / questions per request"
+ },
+ "CostLLMInMin": {
+  "text": "115",
+  "value": 114.5182995208482,
+  "source": "cost/cost_s.csv",
+  "how": "LLM zero: min input tokens per decision"
+ },
+ "CostLLMInMax": {
+  "text": "288",
+  "value": 288.30127345844505,
+  "source": "cost/cost_s.csv",
+  "how": "LLM zero: max input tokens per decision"
+ },
+ "CostLLMOutMin": {
+  "text": "14",
+  "value": 14.003699788583509,
+  "source": "cost/cost_s.csv",
+  "how": "LLM zero: min output tokens per decision"
+ },
+ "CostLLMOutMax": {
+  "text": "150",
+  "value": 150.33581632653062,
+  "source": "cost/cost_s.csv",
+  "how": "LLM zero: max output tokens per decision"
+ },
+ "CostLLMSecMin": {
+  "text": "0.9",
+  "value": 0.875,
+  "source": "cost/cost_s.csv",
+  "how": "LLM zero: min median seconds per call"
+ },
+ "CostLLMSecMax": {
+  "text": "3.0",
+  "value": 2.9845,
+  "source": "cost/cost_s.csv",
+  "how": "LLM zero: max median seconds per call"
+ },
+ "CostFewInMax": {
+  "text": "2,006",
+  "value": 2006.2081099195711,
+  "source": "cost/cost_s.csv",
+  "how": "LLM few-shot: max input tokens per decision"
+ },
+ "CostRatioMin": {
+  "text": "19",
+  "value": 18.71997338706146,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "Llama 3.1 405B (token) and GPT-4.1 (verbal, token) per 1,000 decisions over pplx-decider (packed), central prices: min over domains"
+ },
+ "CostRatioMax": {
+  "text": "91",
+  "value": 91.49909721449018,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "max of the same"
+ },
+ "CostGemRatioMin": {
+  "text": "3",
+  "value": 2.744984105464803,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "Gemini 2.5 Flash (token) per 1,000 decisions over pplx-decider (packed): min over domains"
+ },
+ "CostGemRatioMax": {
+  "text": "8",
+  "value": 8.268706743735704,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "max of the same"
+ },
+ "CostLabelPrice": {
+  "text": "\\$0.25",
+  "value": 0.25,
+  "source": "rev1/escalation/cost_configs.csv",
+  "how": "assumed price of a human label (central case)"
+ },
+ "CostLabelPriceLow": {
+  "text": "\\$0.05",
+  "value": 0.05,
+  "source": "rev1/escalation/cost_configs.csv",
+  "how": "low case"
+ },
+ "CostLabelPriceHigh": {
+  "text": "\\$1.00",
+  "value": 1.0,
+  "source": "rev1/escalation/cost_configs.csv",
+  "how": "high case"
+ },
+ "CostLabelsAtom": {
+  "text": "\\$50",
+  "value": 50.0,
+  "source": "rev1/escalation/cost_configs.csv",
+  "how": "200 labels per atom at the central label price"
+ },
+ "CostGpuHour": {
+  "text": "\\$3.19",
+  "value": 3.19,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "A100-80GB on-demand price per GPU-hour used for the decision models (central)"
+ },
+ "CostSelfPplxMin": {
+  "text": "\\$0.024",
+  "value": 0.0240539006590705,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "pplx-decider packed: A100 dollars per 1,000 decisions, min over domains"
+ },
+ "CostSelfPplxMax": {
+  "text": "\\$0.038",
+  "value": 0.0377891435271317,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "max of the same"
+ },
+ "ThruTokEOneLo": {
+  "text": "14,400",
+  "value": 14429.663577033158,
+  "source": "rev1/throughput/saturated.json",
+  "how": "elephant-1: input tokens/s on one A100 kept busy, lower of reviews and complaints"
+ },
+ "ThruTokEOneHi": {
+  "text": "15,100",
+  "value": 15131.569805399073,
+  "source": "rev1/throughput/saturated.json",
+  "how": "elephant-1: the same, higher"
+ },
+ "ThruTokPplxLo": {
+  "text": "1,900",
+  "value": 1912.0707848700088,
+  "source": "rev1/throughput/saturated.json",
+  "how": "pplx-decider-v1.2: input tokens/s on one A100 kept busy, lower of reviews and complaints"
+ },
+ "ThruTokPplxHi": {
+  "text": "2,400",
+  "value": 2438.2668399531067,
+  "source": "rev1/throughput/saturated.json",
+  "how": "pplx-decider-v1.2: the same, higher"
+ },
+ "ThruTokFlashLo": {
+  "text": "8,700",
+  "value": 8680.736392561766,
+  "source": "rev1/throughput/saturated.json",
+  "how": "pplx-decider-flash-v1.2: input tokens/s on one A100 kept busy, lower of reviews and complaints"
+ },
+ "ThruTokFlashHi": {
+  "text": "9,400",
+  "value": 9426.325555073148,
+  "source": "rev1/throughput/saturated.json",
+  "how": "pplx-decider-flash-v1.2: the same, higher"
+ },
+ "CostBenchOverMin": {
+  "text": "14\\%",
+  "value": 0.1374079769239891,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "pplx models: throughput basis over the server's own GPU time, minus 1 (min)"
+ },
+ "CostBenchOverMax": {
+  "text": "46\\%",
+  "value": 0.4554530604431588,
+  "source": "rev1/escalation/cost_per_1000.csv",
+  "how": "max of the same"
+ },
+ "CostCrossLow": {
+  "text": "\\$1.26",
+  "value": 1.2589,
+  "source": "rev1/escalation/cost_crossover.csv",
+  "how": "dollars of evidence per query from which people (label price low) beat the best LLM in every domain"
+ },
+ "CostCrossCentral": {
+  "text": "\\$6",
+  "value": 6.3096,
+  "source": "rev1/escalation/cost_crossover.csv",
+  "how": "dollars of evidence per query from which people (label price central) beat the best LLM in every domain"
+ },
+ "CostCrossHigh": {
+  "text": "\\$25",
+  "value": 25.1189,
+  "source": "rev1/escalation/cost_crossover.csv",
+  "how": "dollars of evidence per query from which people (label price high) beat the best LLM in every domain"
+ },
+ "CostBestLLMMax": {
+  "text": "18\\%",
+  "value": 0.1772151898734176,
+  "source": "rev1/escalation/cost_crossover.csv",
+  "how": "largest error cut against the gold of the best LLM evidence at any budget, over domains"
+ },
+ "CostSmallBudget": {
+  "text": "25",
+  "value": 25,
+  "source": "rev1/escalation/cost_configs.csv",
+  "how": "smallest label budget per query in the equal-cost comparison"
+ },
+ "CostBestLLMSpend": {
+  "text": "16 cents",
+  "value": 0.1553787259694642,
+  "source": "rev1/escalation/cost_crossover.csv",
+  "how": "most the best LLM configuration spends per query"
+ },
+ "LLMDecisionsS": {
+  "text": "401,816",
+  "value": 401816,
+  "source": "llm/*/*/{movies,nhtsa,products}_s_*.jsonl",
+  "how": "LLM decisions on DecideBench S over the LLM variants of Table engines"
+ },
+ "LLMUnparsed": {
+  "text": "13",
+  "value": 13,
+  "source": "llm/*/*/{movies,nhtsa,products}_s_*.jsonl",
+  "how": "of those, replies without a parsable answer after six attempts"
+ },
+ "DBEceRawMin": {
+  "text": "0.014",
+  "value": 0.0137539170966687,
+  "source": "decisions/decisions_s.csv",
+  "how": "DecideBench S: min over domain x DM of the mean raw ECE"
+ },
+ "DBEceRawMax": {
+  "text": "0.103",
+  "value": 0.1031565516220862,
+  "source": "decisions/decisions_s.csv",
+  "how": "DecideBench S: max of the same"
+ },
+ "DBEceCalMax": {
+  "text": "0.020",
+  "value": 0.0201228652674925,
+  "source": "decisions/decisions_s.csv",
+  "how": "DecideBench S: max over domain x DM of the mean ECE after Platt on 200 stratified labels (unlabeled decisions)"
+ },
+ "EngBestDMMovies": {
+  "text": "0.122",
+  "value": 0.1221373723624582,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "movies: best decision model, DecideBench v1 error averaged over templates, 25 draws"
+ },
+ "EngBestLLMMovies": {
+  "text": "0.136",
+  "value": 0.1356781276943234,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "movies: best LLM-only engine (any variant), same"
+ },
+ "EngGainMovies": {
+  "text": "10\\%",
+  "value": 0.0998005762754326,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "movies: 1 - best DM / best LLM, 25 draws"
+ },
+ "EngGainLoMovies": {
+  "text": "2.5\\%",
+  "value": 0.0248132025177366,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "movies: lower end of its 95% paired-bootstrap interval"
+ },
+ "EngGainHiMovies": {
+  "text": "16.3\\%",
+  "value": 0.1627349621059134,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "movies: upper end of the same"
+ },
+ "EngAucDMMinMovies": {
+  "text": "0.965",
+  "value": 0.9646255559088258,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "movies: lowest AUROC of a decision model"
+ },
+ "EngAucDMMaxMovies": {
+  "text": "0.977",
+  "value": 0.976986521695266,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "movies: highest AUROC of a decision model"
+ },
+ "EngAucLLMMaxMovies": {
+  "text": "0.976",
+  "value": 0.9755574899768226,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "movies: highest AUROC of an LLM variant"
+ },
+ "EngAucVerbMaxMovies": {
+  "text": "0.970",
+  "value": 0.9703152916834564,
+  "source": "decide/results/decisions/decisions_s.csv; rev1/textref/decisions.csv",
+  "how": "movies: highest AUROC of an LLM stating confidence in words (open and hosted)"
+ },
+ "EngUncLlamaMovies": {
+  "text": "4\\%",
+  "value": 0.0425510204081632,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "movies: share of llama-3.1-405b-instruct-fp8 decisions with p in (0.1, 0.9)"
+ },
+ "EngUncPplxMovies": {
+  "text": "24\\%",
+  "value": 0.2437755102040816,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "movies: share of pplx-decider-v1.2 decisions with p in (0.1, 0.9)"
+ },
+ "EngBestDMVehicles": {
+  "text": "0.412",
+  "value": 0.4121904523181579,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "vehicles: best decision model, DecideBench v1 error averaged over templates, 25 draws"
+ },
+ "EngBestLLMVehicles": {
+  "text": "0.436",
+  "value": 0.436186985127301,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "vehicles: best LLM-only engine (any variant), same"
+ },
+ "EngGainVehicles": {
+  "text": "5.5\\%",
+  "value": 0.0550143255698922,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "vehicles: 1 - best DM / best LLM, 25 draws"
+ },
+ "EngGainLoVehicles": {
+  "text": "1.2\\%",
+  "value": 0.0121705629312763,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "vehicles: lower end of its 95% paired-bootstrap interval"
+ },
+ "EngGainHiVehicles": {
+  "text": "9\\%",
+  "value": 0.0895739802265627,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "vehicles: upper end of the same"
+ },
+ "EngAucDMMinVehicles": {
+  "text": "0.964",
+  "value": 0.963807557728606,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "vehicles: lowest AUROC of a decision model"
+ },
+ "EngAucDMMaxVehicles": {
+  "text": "0.968",
+  "value": 0.9681434533828494,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "vehicles: highest AUROC of a decision model"
+ },
+ "EngAucLLMMaxVehicles": {
+  "text": "0.969",
+  "value": 0.9690169771155905,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "vehicles: highest AUROC of an LLM variant"
+ },
+ "EngAucVerbMaxVehicles": {
+  "text": "0.960",
+  "value": 0.9600882923653435,
+  "source": "decide/results/decisions/decisions_s.csv; rev1/textref/decisions.csv",
+  "how": "vehicles: highest AUROC of an LLM stating confidence in words (open and hosted)"
+ },
+ "EngUncLlamaVehicles": {
+  "text": "2\\%",
+  "value": 0.0165884718498659,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "vehicles: share of llama-3.1-405b-instruct-fp8 decisions with p in (0.1, 0.9)"
+ },
+ "EngUncPplxVehicles": {
+  "text": "2\\%",
+  "value": 0.0152060991957104,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "vehicles: share of pplx-decider-v1.2 decisions with p in (0.1, 0.9)"
+ },
+ "EngBestDMProducts": {
+  "text": "0.160",
+  "value": 0.159568675910087,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "products: best decision model, DecideBench v1 error averaged over templates, 25 draws"
+ },
+ "EngBestLLMProducts": {
+  "text": "0.173",
+  "value": 0.1733098563401153,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "products: best LLM-only engine (any variant), same"
+ },
+ "EngGainProducts": {
+  "text": "7.9\\%",
+  "value": 0.0792867798762793,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "products: 1 - best DM / best LLM, 25 draws"
+ },
+ "EngGainLoProducts": {
+  "text": "2.9\\%",
+  "value": 0.0286299003533688,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "products: lower end of its 95% paired-bootstrap interval"
+ },
+ "EngGainHiProducts": {
+  "text": "13.4\\%",
+  "value": 0.1342851170429441,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "products: upper end of the same"
+ },
+ "EngAucDMMinProducts": {
+  "text": "0.983",
+  "value": 0.9833900293362052,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "products: lowest AUROC of a decision model"
+ },
+ "EngAucDMMaxProducts": {
+  "text": "0.987",
+  "value": 0.9872573406179534,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "products: highest AUROC of a decision model"
+ },
+ "EngAucLLMMaxProducts": {
+  "text": "0.986",
+  "value": 0.9863690275382602,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "products: highest AUROC of an LLM variant"
+ },
+ "EngAucVerbMaxProducts": {
+  "text": "0.982",
+  "value": 0.9819714570031124,
+  "source": "decide/results/decisions/decisions_s.csv; rev1/textref/decisions.csv",
+  "how": "products: highest AUROC of an LLM stating confidence in words (open and hosted)"
+ },
+ "EngUncLlamaProducts": {
+  "text": "2\\%",
+  "value": 0.02214587737843545,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "products: share of llama-3.1-405b-instruct-fp8 decisions with p in (0.1, 0.9)"
+ },
+ "EngUncPplxProducts": {
+  "text": "16\\%",
+  "value": 0.15924947145877374,
+  "source": "decide/results/decisions/decisions_s.csv",
+  "how": "products: share of pplx-decider-v1.2 decisions with p in (0.1, 0.9)"
+ },
+ "EngLLMEngines": {
+  "text": "23",
+  "value": 23,
+  "source": "rev1/stats/table6_draws25.csv",
+  "how": "LLM engine x domain pairs in Table engines"
+ },
+ "EngLLMAsIsBest": {
+  "text": "1",
+  "value": 1,
+  "source": "rev1/stats/table6_draws25.csv",
+  "how": "of those, pairs whose best rule is as-is (no recalibration)"
+ },
+ "EngGainMin": {
+  "text": "5.5\\%",
+  "value": 0.0550143255698922,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "min over domains of 1 - best DM / best LLM, 25 draws"
+ },
+ "EngGainMax": {
+  "text": "10\\%",
+  "value": 0.0998005762754326,
+  "source": "rev1/stats/table6_draws25_gap.csv",
+  "how": "max over domains of the same"
+ },
+ "EngDomains": {
+  "text": "3",
+  "value": 3,
+  "source": "rev1/stats/table6_draws25.csv; rev1/stats/table6_draws25_gap.csv; decisions/decisions_s.csv",
+  "how": "domains in the engine comparison"
+ },
+ "WinRateMovies": {
+  "text": "0.55",
+  "value": 0.5542168674698795,
+  "source": "rev1/textref/gaps.csv",
+  "how": "movies: share of instances where pplx-decider's error is below Llama 3.1 405B's against the gold (ties half), 25 draws"
+ },
+ "WinRateLoMovies": {
+  "text": "0.47",
+  "value": 0.4698795180722891,
+  "source": "rev1/textref/gaps.csv",
+  "how": "movies: lower end of its 95% bootstrap interval"
+ },
+ "WinRateHiMovies": {
+  "text": "0.64",
+  "value": 0.6385542168674698,
+  "source": "rev1/textref/gaps.csv",
+  "how": "movies: upper end of the same"
+ },
+ "WinRateVehicles": {
+  "text": "0.66",
+  "value": 0.6551724137931034,
+  "source": "rev1/textref/gaps.csv",
+  "how": "vehicles: share of instances where pplx-decider's error is below Llama 3.1 405B's against the gold (ties half), 25 draws"
+ },
+ "WinRateLoVehicles": {
+  "text": "0.57",
+  "value": 0.5732758620689655,
+  "source": "rev1/textref/gaps.csv",
+  "how": "vehicles: lower end of its 95% bootstrap interval"
+ },
+ "WinRateHiVehicles": {
+  "text": "0.73",
+  "value": 0.7327586206896551,
+  "source": "rev1/textref/gaps.csv",
+  "how": "vehicles: upper end of the same"
+ },
+ "WinRateProducts": {
+  "text": "0.65",
+  "value": 0.6481481481481481,
+  "source": "rev1/textref/gaps.csv",
+  "how": "products: share of instances where pplx-decider's error is below Llama 3.1 405B's against the gold (ties half), 25 draws"
+ },
+ "WinRateLoProducts": {
+  "text": "0.53",
+  "value": 0.5277777777777778,
+  "source": "rev1/textref/gaps.csv",
+  "how": "products: lower end of its 95% bootstrap interval"
+ },
+ "WinRateHiProducts": {
+  "text": "0.75",
+  "value": 0.75,
+  "source": "rev1/textref/gaps.csv",
+  "how": "products: upper end of the same"
+ },
+ "TxtGainVehicles": {
+  "text": "19.2\\%",
+  "value": 0.1921600445378699,
+  "source": "rev1/textref/gaps.csv",
+  "how": "Vehicles, text reference: 1 - best DM / best open LLM, 25 draws"
+ },
+ "TxtWinVehicles": {
+  "text": "0.72",
+  "value": 0.7241379310344828,
+  "source": "rev1/textref/gaps.csv",
+  "how": "Vehicles, text reference: per-instance win rate of the best DM against the best open LLM"
+ },
+ "TxtYesPplx": {
+  "text": "64\\%",
+  "value": 0.6446540880503144,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: share of yes answers (pplx-decider-v1.2, as-is) where the critic marked fresh but the text reference reads no or silent"
+ },
+ "TxtYesLlama": {
+  "text": "46\\%",
+  "value": 0.4606918238993711,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: share of yes answers (llama405b-lp, as-is) where the critic marked fresh but the text reference reads no or silent"
+ },
+ "TxtYesGpt": {
+  "text": "32\\%",
+  "value": 0.3238993710691824,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: share of yes answers (gpt-4.1, as-is) where the critic marked fresh but the text reference reads no or silent"
+ },
+ "TxtMovFreshNo": {
+  "text": "6.5\\%",
+  "value": 0.0648979591836734,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: share of decisions where the critic marked fresh and the text reference reads no or silent"
+ },
+ "TxtSilentPplx": {
+  "text": "90\\%",
+  "value": 0.9004629629629629,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: yes rate (pplx-decider-v1.2) on fresh reviews whose snippet is silent"
+ },
+ "TxtSilentLlama": {
+  "text": "67\\%",
+  "value": 0.6712962962962963,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: yes rate (llama405b-lp) on fresh reviews whose snippet is silent"
+ },
+ "TxtSilentGpt": {
+  "text": "47\\%",
+  "value": 0.4699074074074074,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: yes rate (gpt-4.1) on fresh reviews whose snippet is silent"
+ },
+ "TxtProdAmbPplx": {
+  "text": "79\\%",
+  "value": 0.7923627684964201,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Products positive: yes rate (pplx-decider-v1.2) on reviews rated 4-5 stars that the text reference finds ambiguous"
+ },
+ "TxtProdAmbLlama": {
+  "text": "65\\%",
+  "value": 0.6515513126491647,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Products positive: yes rate (llama405b-lp) on reviews rated 4-5 stars that the text reference finds ambiguous"
+ },
+ "TxtProdAmbGpt": {
+  "text": "54\\%",
+  "value": 0.5369928400954654,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Products positive: yes rate (gpt-4.1) on reviews rated 4-5 stars that the text reference finds ambiguous"
+ },
+ "FrGptRankTextMin": {
+  "text": "second",
+  "value": 2,
+  "source": "rev1/textref/table6.csv",
+  "how": "text reference: best rank of a GPT-4.1 variant among all engines, best domain"
+ },
+ "FrGptRankTextMax": {
+  "text": "third",
+  "value": 3,
+  "source": "rev1/textref/table6.csv",
+  "how": "the same, worst domain"
+ },
+ "FrGoldRankMin": {
+  "text": "second",
+  "value": 2,
+  "source": "rev1/textref/table6.csv",
+  "how": "metadata gold: best rank of a hosted LLM, Movies and Products, best of the two"
+ },
+ "FrGoldRankMax": {
+  "text": "third",
+  "value": 3,
+  "source": "rev1/textref/table6.csv",
+  "how": "the same, worse of the two"
+ },
+ "FrGoldRankVehicles": {
+  "text": "sixth",
+  "value": 6,
+  "source": "rev1/textref/table6.csv",
+  "how": "metadata gold, Vehicles: best rank of a hosted LLM"
+ },
+ "TxtTowAmbLlama": {
+  "text": "40\\%",
+  "value": 0.4012158054711245,
+  "source": "rev1/textref/decisions.csv",
+  "how": "towed: Llama 3.1 405B's yes rate on narratives the text reference finds ambiguous"
+ },
+ "TxtTowAmbPplx": {
+  "text": "5\\%",
+  "value": 0.054711246200607834,
+  "source": "rev1/textref/decisions.csv",
+  "how": "towed: pplx-decider's yes rate on the same"
+ },
+ "TxtBenchDMMovies": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "movies, text reference: templates where the DM column is at most the LLM (Llama 3.1 405B) column"
+ },
+ "TxtBenchRowsMovies": {
+  "text": "9",
+  "value": 9,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "movies: templates"
+ },
+ "TxtBenchDMVehicles": {
+  "text": "9",
+  "value": 9,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "vehicles, text reference: templates where the DM column is at most the LLM (Llama 3.1 405B) column"
+ },
+ "TxtBenchRowsVehicles": {
+  "text": "10",
+  "value": 10,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "vehicles: templates"
+ },
+ "TxtBenchDMProducts": {
+  "text": "4",
+  "value": 4,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "products, text reference: templates where the DM column is at most the LLM (Llama 3.1 405B) column"
+ },
+ "TxtBenchRowsProducts": {
+  "text": "8",
+  "value": 8,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "products: templates"
+ },
+ "TxtCalProd": {
+  "text": "0.009",
+  "value": 0.0092764720782586,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "Products, text: DM minus calibrated cascade, mean over templates"
+ },
+ "TxtCalProdLo": {
+  "text": "0.001",
+  "value": 0.0011341885107601,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "lower end of its paired 95% interval"
+ },
+ "TxtCalProdHi": {
+  "text": "0.016",
+  "value": 0.0161626788238305,
+  "source": "rev1/textref/table7_consistent.csv",
+  "how": "upper end of the same"
+ },
+ "TxtMovAgree": {
+  "text": "80\\%",
+  "value": 0.8030612244897959,
+  "source": "rev1/textref/decisions.csv",
+  "how": "Movies: share of decisions where the gold and the text reference agree"
+ },
+ "EscQueries": {
+  "text": "13",
+  "value": 13,
+  "source": "rev1/escalation/crossref_esc13_s_*.parquet",
+  "how": "queries in the escalation experiments, over domains"
+ },
+ "EscVariants": {
+  "text": "9",
+  "value": 9,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "LLM variants whose answers the escalation replays"
+ },
+ "EscCellsAll": {
+  "text": "26",
+  "value": 26,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "LLM variant x domain cells (Mistral token has no Products tape)"
+ },
+ "EscGoldWorse": {
+  "text": "17",
+  "value": 17,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "cells (query-aware, LLM as final, 400) where the error against the gold rises beyond noise; gold labels"
+ },
+ "EscGoldBetter": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "cells where it falls beyond noise; gold labels"
+ },
+ "EscTextWorse": {
+  "text": "19",
+  "value": 19,
+  "source": "rev1/escalation/three_refs_truthtext.csv",
+  "how": "cells where the error against the text rises beyond noise; text labels"
+ },
+ "EscTextBetter": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/escalation/three_refs_truthtext.csv",
+  "how": "cells where it falls beyond noise; text labels"
+ },
+ "EscGptVehText": {
+  "text": "27\\%",
+  "value": 0.2724196277495769,
+  "source": "rev1/escalation/three_refs_truthtext.csv",
+  "how": "GPT-4.1 (verbal), Vehicles, text labels: error cut against the text"
+ },
+ "EscGptVehTextLfo": {
+  "text": "20\\%",
+  "value": 0.1966942148760331,
+  "source": "rev1/escalation/three_refs_truthtext.csv",
+  "how": "the same against the text reference rebuilt without the OpenAI reader"
+ },
+ "EscPeopleMin": {
+  "text": "80\\%",
+  "value": 0.7951668584579977,
+  "source": "rev1/escalation/three_refs.csv; rev1/escalation/three_refs_truthtext.csv",
+  "how": "people: smallest error cut over domains and the two settings (gold labels against the gold, text labels against the text)"
+ },
+ "EscPeopleMax": {
+  "text": "98\\%",
+  "value": 0.9765395894428152,
+  "source": "rev1/escalation/three_refs.csv; rev1/escalation/three_refs_truthtext.csv",
+  "how": "largest of the same"
+ },
+ "EscMixBetter": {
+  "text": "11",
+  "value": 11,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "cells where the LLM lowers the error against the text beyond noise, with gold labels"
+ },
+ "EscMixWorse": {
+  "text": "8",
+  "value": 8,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "cells where it raises it beyond noise, with gold labels"
+ },
+ "EscMixPeopleMin": {
+  "text": "16\\%",
+  "value": 0.1622562674094707,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "people with gold labels: smallest rise of the error against the text"
+ },
+ "EscMixPeopleMax": {
+  "text": "51\\%",
+  "value": 0.5072463768115942,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "largest of the same"
+ },
+ "EscMajoBetter": {
+  "text": "13",
+  "value": 13,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "cells that look better beyond noise against the other open LLMs' majority (gold labels)"
+ },
+ "EscMajoWorse": {
+  "text": "6",
+  "value": 6,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "cells that look worse beyond noise against it"
+ },
+ "EscRefsThree": {
+  "text": "35\\%",
+  "value": 0.348551282051282,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "band, 400: share of escalated decisions on which gold, text and the open LLMs' majority are not all equal"
+ },
+ "EscRefsThreeLo": {
+  "text": "30\\%",
+  "value": 0.2956580128205128,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "lower end of its 95% interval"
+ },
+ "EscRefsThreeHi": {
+  "text": "41\\%",
+  "value": 0.413186858974359,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "upper end"
+ },
+ "EscRefsTextGold": {
+  "text": "25\\%",
+  "value": 0.2545641025641025,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "band, 400: share where text and gold differ"
+ },
+ "EscRefsMajoGold": {
+  "text": "27\\%",
+  "value": 0.2717820512820513,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "band, 400: share where majo and gold differ"
+ },
+ "EscRefsTextMajo": {
+  "text": "17\\%",
+  "value": 0.1707564102564102,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "band, 400: share where text and majo differ"
+ },
+ "EscRefsMid": {
+  "text": "48\\%",
+  "value": 0.4792538007037111,
+  "source": "rev1/escalation/refs_disagree_ci.csv",
+  "how": "zone [.3, .7): share of decisions on which the three references are not all equal"
+ },
+ "EscMidHelpsGold": {
+  "text": "11",
+  "value": 11,
+  "source": "rev1/escalation/three_refs.csv",
+  "how": "zone [.3,.7), final: cells better beyond noise against the gold (gold labels)"
+ },
+ "EscMidHelpsText": {
+  "text": "14",
+  "value": 14,
+  "source": "rev1/escalation/three_refs_truthtext.csv",
+  "how": "the same against the text (text labels)"
+ },
+ "EscCalpWorseMax": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/escalation/three_refs.csv; rev1/escalation/three_refs_truthtext.csv",
+  "how": "calp: most cells worse beyond noise, over the two label sources"
+ },
+ "EscCalpBetterMin": {
+  "text": "7",
+  "value": 7,
+  "source": "rev1/escalation/three_refs.csv; rev1/escalation/three_refs_truthtext.csv",
+  "how": "calp: fewest cells better beyond noise"
+ },
+ "EscCalpBetterMax": {
+  "text": "9",
+  "value": 9,
+  "source": "rev1/escalation/three_refs.csv; rev1/escalation/three_refs_truthtext.csv",
+  "how": "calp: most cells better beyond noise"
+ },
+ "EscMidTextGainMax": {
+  "text": "26",
+  "value": 26.300578034682083,
+  "source": "rev1/escalation/band_zones_text_truthtext_boot.csv",
+  "how": "[.3,.7), text labels and scoring: largest accuracy gain (points) of an LLM over the calibrated DM (GPT-4.1, Vehicles)"
+ },
+ "EscLotusOracleMin": {
+  "text": "50\\%",
+  "value": 0.49923497267759565,
+  "source": "rev1/escalation/cascade_sim_summary.csv",
+  "how": "LOTUS approximate filter: smallest share of runs meeting its precision and recall targets relative to the LLM oracle (mean over LLMs, domains, atoms; per target and delta)"
+ },
+ "EscLotusOracleMax": {
+  "text": "74\\%",
+  "value": 0.7362295081967214,
+  "source": "rev1/escalation/cascade_sim_summary.csv",
+  "how": "largest of the same"
+ },
+ "EscLotusGoldMax": {
+  "text": "13\\%",
+  "value": 0.12595628415300544,
+  "source": "rev1/escalation/cascade_sim_summary.csv",
+  "how": "LOTUS: largest share meeting the targets against the gold"
+ },
+ "EscLotusTextMax": {
+  "text": "49\\%",
+  "value": 0.49010928961748634,
+  "source": "rev1/escalation/cascade_sim_summary.csv",
+  "how": "LOTUS: largest share meeting them against the text"
+ },
+ "EscCascadeLLMs": {
+  "text": "9",
+  "value": 9,
+  "source": "rev1/escalation/cascade_sim_summary.csv",
+  "how": "LLM variants used as the oracle"
+ },
+ "BandDMMovies": {
+  "text": "0.76",
+  "value": 0.7556217013932315,
+  "source": "band/band_s.csv",
+  "how": "accuracy of the calibrated DM inside (0.1, 0.9)"
+ },
+ "BandLLMMinMovies": {
+  "text": "0.66",
+  "value": 0.6629730608569498,
+  "source": "band/band_s.csv",
+  "how": "min LLM accuracy inside the band"
+ },
+ "BandLLMMaxMovies": {
+  "text": "0.76",
+  "value": 0.7591985792541084,
+  "source": "band/band_s.csv",
+  "how": "max LLM accuracy inside the band"
+ },
+ "BandDMVehicles": {
+  "text": "0.66",
+  "value": 0.6563257392147358,
+  "source": "band/band_s.csv",
+  "how": "accuracy of the calibrated DM inside (0.1, 0.9)"
+ },
+ "BandLLMMinVehicles": {
+  "text": "0.56",
+  "value": 0.5563326639429402,
+  "source": "band/band_s.csv",
+  "how": "min LLM accuracy inside the band"
+ },
+ "BandLLMMaxVehicles": {
+  "text": "0.61",
+  "value": 0.614777369988228,
+  "source": "band/band_s.csv",
+  "how": "max LLM accuracy inside the band"
+ },
+ "BandDMProducts": {
+  "text": "0.73",
+  "value": 0.7270443613041154,
+  "source": "band/band_s.csv",
+  "how": "accuracy of the calibrated DM inside (0.1, 0.9)"
+ },
+ "BandLLMMinProducts": {
+  "text": "0.64",
+  "value": 0.6439337252805986,
+  "source": "band/band_s.csv",
+  "how": "min LLM accuracy inside the band"
+ },
+ "BandLLMMaxProducts": {
+  "text": "0.73",
+  "value": 0.7291288081239978,
+  "source": "band/band_s.csv",
+  "how": "max LLM accuracy inside the band"
+ },
+ "BandShareMovies": {
+  "text": "28\\%",
+  "value": 0.27766481684701827,
+  "source": "band/band_s.csv",
+  "how": "share of unlabeled decisions inside (0.1, 0.9)"
+ },
+ "BandShareVehicles": {
+  "text": "4\\%",
+  "value": 0.04172734627831715,
+  "source": "band/band_s.csv",
+  "how": "share of unlabeled decisions inside (0.1, 0.9)"
+ },
+ "BandShareProducts": {
+  "text": "13\\%",
+  "value": 0.13469609196820914,
+  "source": "band/band_s.csv",
+  "how": "share of unlabeled decisions inside (0.1, 0.9)"
+ },
+ "BandMidDMMovies": {
+  "text": "0.61",
+  "value": 0.6142603469471384,
+  "source": "band/band_s.csv",
+  "how": "accuracy of the calibrated DM in [.3, .7)"
+ },
+ "BandMidLLMMaxMovies": {
+  "text": "0.68",
+  "value": 0.6752492828848518,
+  "source": "band/band_s.csv",
+  "how": "max LLM accuracy in [.3, .7)"
+ },
+ "BandMidAboveMovies": {
+  "text": "5",
+  "value": 5,
+  "source": "band/band_s.csv",
+  "how": "LLM variants (of every prompt variant) more accurate than the calibrated DM in [.3, .7), by more than 0.005"
+ },
+ "BandMidVariantsMovies": {
+  "text": "8",
+  "value": 8,
+  "source": "band/band_s.csv",
+  "how": "LLM variants in the band comparison"
+ },
+ "BandMidShareMovies": {
+  "text": "10\\%",
+  "value": 0.10169609245857006,
+  "source": "band/band_s.csv",
+  "how": "share of unlabeled decisions in [.3, .7)"
+ },
+ "BandMidDMVehicles": {
+  "text": "0.58",
+  "value": 0.5764821487061906,
+  "source": "band/band_s.csv",
+  "how": "accuracy of the calibrated DM in [.3, .7)"
+ },
+ "BandMidLLMMaxVehicles": {
+  "text": "0.55",
+  "value": 0.5500600502238235,
+  "source": "band/band_s.csv",
+  "how": "max LLM accuracy in [.3, .7)"
+ },
+ "BandMidAboveVehicles": {
+  "text": "0",
+  "value": 0,
+  "source": "band/band_s.csv",
+  "how": "LLM variants (of every prompt variant) more accurate than the calibrated DM in [.3, .7), by more than 0.005"
+ },
+ "BandMidVariantsVehicles": {
+  "text": "8",
+  "value": 8,
+  "source": "band/band_s.csv",
+  "how": "LLM variants in the band comparison"
+ },
+ "BandMidShareVehicles": {
+  "text": "3\\%",
+  "value": 0.02646497919556172,
+  "source": "band/band_s.csv",
+  "how": "share of unlabeled decisions in [.3, .7)"
+ },
+ "BandMidDMProducts": {
+  "text": "0.60",
+  "value": 0.5951333919671651,
+  "source": "band/band_s.csv",
+  "how": "accuracy of the calibrated DM in [.3, .7)"
+ },
+ "BandMidLLMMaxProducts": {
+  "text": "0.64",
+  "value": 0.6402081501026092,
+  "source": "band/band_s.csv",
+  "how": "max LLM accuracy in [.3, .7)"
+ },
+ "BandMidAboveProducts": {
+  "text": "6",
+  "value": 6,
+  "source": "band/band_s.csv",
+  "how": "LLM variants (of every prompt variant) more accurate than the calibrated DM in [.3, .7), by more than 0.005"
+ },
+ "BandMidVariantsProducts": {
+  "text": "7",
+  "value": 7,
+  "source": "band/band_s.csv",
+  "how": "LLM variants in the band comparison"
+ },
+ "BandMidShareProducts": {
+  "text": "5\\%",
+  "value": 0.049113306952383154,
+  "source": "band/band_s.csv",
+  "how": "share of unlabeled decisions in [.3, .7)"
+ },
+ "SelMBand": {
+  "text": "154.4",
+  "value": 154.44444444444446,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, band, tuned early rule, 1600 calls"
+ },
+ "SelMOurs": {
+  "text": "74.8",
+  "value": 74.77777777777777,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, query-aware (early), 1600 calls"
+ },
+ "SelMKim": {
+  "text": "80.0",
+  "value": 80.0,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, Kim's prices (4 rounds), 1600 calls"
+ },
+ "SelMLate": {
+  "text": "77.9",
+  "value": 77.94444444444444,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, query-aware late, 1600 calls"
+ },
+ "SelMZero": {
+  "text": "217.3",
+  "value": 217.25925925925927,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, tuned early rule, no calls"
+ },
+ "SelMBandToMatch": {
+  "text": "more than 1{,}600",
+  "value": NaN,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "calls the band needs to match query-aware selection at 400"
+ },
+ "SelMOursFourHundred": {
+  "text": "134.4",
+  "value": 134.44444444444446,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, query-aware (early), 400 calls"
+ },
+ "SelMBandFourHundred": {
+  "text": "192.1",
+  "value": 192.07407407407408,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, band, tuned early rule, 400 calls"
+ },
+ "SelMCutFourHundred": {
+  "text": "30\\%",
+  "value": 0.3000385653682992,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M: 1 - (better lineage-aware rule) / band, 400 resolutions"
+ },
+ "SelMCutSixteenHundred": {
+  "text": "52\\%",
+  "value": 0.5158273381294964,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M: 1 - (better lineage-aware rule) / band, 1600 resolutions"
+ },
+ "SelMEvents": {
+  "text": "80,583",
+  "value": 80583,
+  "source": "results/raw/nhtsa_m_atoms",
+  "how": "complaints in the Vehicles M tier"
+ },
+ "SelMTowedOurs": {
+  "text": "126.4",
+  "value": 126.44444444444444,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, exists towed, early, tuned rule, 1600 calls"
+ },
+ "SelMTowedKim": {
+  "text": "184.7",
+  "value": 184.66666666666666,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, exists towed, kim, tuned rule, 1600 calls"
+ },
+ "SelMTowedBand": {
+  "text": "374.1",
+  "value": 374.1111111111111,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M, exists towed, band, tuned rule, 1600 calls"
+ },
+ "SelAllBand": {
+  "text": "123.0",
+  "value": 123.00617283950618,
+  "source": "rev1/escalation/fig4_bands.csv",
+  "how": "Vehicles M, all T2-T4 instances: band, 1600"
+ },
+ "SelAllOurs": {
+  "text": "59.4",
+  "value": 59.382716049382715,
+  "source": "rev1/escalation/fig4_bands.csv",
+  "how": "Vehicles M, all T2-T4 instances: query-aware, 1600"
+ },
+ "SelAllInstances": {
+  "text": "36",
+  "value": 36,
+  "source": "rev1/escalation/selection_rules.csv",
+  "how": "Vehicles M T2-T4 instances"
+ },
+ "SelMKimWins": {
+  "text": "5",
+  "value": 5,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M queries where Kim beats query-aware at 1600"
+ },
+ "SelMQueries": {
+  "text": "6",
+  "value": 6,
+  "source": "escalate/m/escalate_gold_all3.csv",
+  "how": "Vehicles M queries"
+ },
+ "DepTauMin": {
+  "text": "0.7",
+  "value": 0.6687989203570466,
+  "source": "dependence/dependence_s.csv",
+  "how": "min over domain x model of the mean random-effect scale"
+ },
+ "DepTauMax": {
+  "text": "1.8",
+  "value": 1.756042627460213,
+  "source": "dependence/dependence_s.csv",
+  "how": "max of the same"
+ },
+ "DepPredPlattMovies": {
+  "text": "18.7",
+  "value": 18.661012103349165,
+  "source": "dependence/dependence_s.csv",
+  "how": "errors the Platt answer marginals predict for themselves"
+ },
+ "DepActualPlattMovies": {
+  "text": "21.9",
+  "value": 21.933333333333334,
+  "source": "dependence/dependence_s.csv",
+  "how": "actual errors of the late rule under Platt"
+ },
+ "DepPredREMovies": {
+  "text": "20.9",
+  "value": 20.874696868637685,
+  "source": "dependence/dependence_s.csv",
+  "how": "errors the random-effect marginals predict"
+ },
+ "DepActualREMovies": {
+  "text": "21.5",
+  "value": 21.533333333333335,
+  "source": "dependence/dependence_s.csv",
+  "how": "actual errors under random effects"
+ },
+ "DepPredPlattVehicles": {
+  "text": "17.6",
+  "value": 17.5872678632506,
+  "source": "dependence/dependence_s.csv",
+  "how": "errors the Platt answer marginals predict for themselves"
+ },
+ "DepActualPlattVehicles": {
+  "text": "23.3",
+  "value": 23.333333333333332,
+  "source": "dependence/dependence_s.csv",
+  "how": "actual errors of the late rule under Platt"
+ },
+ "DepPredREVehicles": {
+  "text": "19.9",
+  "value": 19.937473961072197,
+  "source": "dependence/dependence_s.csv",
+  "how": "errors the random-effect marginals predict"
+ },
+ "DepActualREVehicles": {
+  "text": "22.4",
+  "value": 22.433333333333334,
+  "source": "dependence/dependence_s.csv",
+  "how": "actual errors under random effects"
+ },
+ "BenchInstances": {
+  "text": "253",
+  "value": 253,
+  "source": "bench/instances_s.jsonl",
+  "how": "template instances at tier S"
+ },
+ "BenchTemplates": {
+  "text": "10",
+  "value": 10,
+  "source": "bench/instances_s.jsonl",
+  "how": "templates instantiated"
+ },
+ "BenchInstMovies": {
+  "text": "83",
+  "value": 83,
+  "source": "bench/instances_s.jsonl",
+  "how": "movies: instances"
+ },
+ "BenchInstVehicles": {
+  "text": "116",
+  "value": 116,
+  "source": "bench/instances_s.jsonl",
+  "how": "vehicles: instances"
+ },
+ "BenchInstProducts": {
+  "text": "54",
+  "value": 54,
+  "source": "bench/instances_s.jsonl",
+  "how": "products: instances"
+ },
+ "BenchDMWins": {
+  "text": "24",
+  "value": 24,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "template x domain rows where pplx-decider <= Llama 3.1 405B (token)"
+ },
+ "BenchRows": {
+  "text": "27",
+  "value": 27,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "template x domain rows"
+ },
+ "BenchDMSig": {
+  "text": "6",
+  "value": 6,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "rows where the paired 95% interval of DM minus LLM lies below zero"
+ },
+ "BenchLLMSig": {
+  "text": "1",
+  "value": 1,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "rows where it lies above zero"
+ },
+ "BenchDMWinsLo": {
+  "text": "19",
+  "value": 19,
+  "source": "rev1/stats/table7_rowcounts.csv",
+  "how": "bootstrap 2.5 percentile of that count"
+ },
+ "BenchDMWinsHi": {
+  "text": "25",
+  "value": 25,
+  "source": "rev1/stats/table7_rowcounts.csv",
+  "how": "bootstrap 97.5 percentile of that count"
+ },
+ "BenchCalDiffLoMovies": {
+  "text": "$-$0.008",
+  "value": -0.0081453505421638,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "movies: calibrated cascade minus pplx-decider, mean over templates: lower end of the 95% interval"
+ },
+ "BenchCalDiffHiMovies": {
+  "text": "0.008",
+  "value": 0.0078019074551969,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "movies: upper end of the same"
+ },
+ "BenchCalDiffLoVehicles": {
+  "text": "$-$0.017",
+  "value": -0.0172926083460739,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "vehicles: calibrated cascade minus pplx-decider, mean over templates: lower end of the 95% interval"
+ },
+ "BenchCalDiffHiVehicles": {
+  "text": "0.019",
+  "value": 0.0192540528824768,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "vehicles: upper end of the same"
+ },
+ "BenchCalDiffLoProducts": {
+  "text": "$-$0.002",
+  "value": -0.0015842793472292,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "products: calibrated cascade minus pplx-decider, mean over templates: lower end of the 95% interval"
+ },
+ "BenchCalDiffHiProducts": {
+  "text": "0.007",
+  "value": 0.0074304695132873,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "products: upper end of the same"
+ },
+ "BenchCascadeBest": {
+  "text": "18",
+  "value": 18,
+  "source": "rev1/stats/table7_ci.csv",
+  "how": "rows in which a cascade is the best engine when each family's engine is chosen per template on the scored gold (ties count)"
+ },
+ "BenchCascadeBestHeld": {
+  "text": "12",
+  "value": 12,
+  "source": "rev1/stats/selection_table7.csv",
+  "how": "the same count when the choice is made leave-one-instance-out"
+ },
+ "BenchOracleCalMovies": {
+  "text": "0.117",
+  "value": 0.1174249588204533,
+  "source": "rev1/stats/selection_table7.csv",
+  "how": "Movies: Cal column averaged over templates, engine chosen per template on the scored gold"
+ },
+ "BenchHeldCalMovies": {
+  "text": "0.128",
+  "value": 0.1284485392954193,
+  "source": "rev1/stats/selection_table7.csv",
+  "how": "Movies: Cal column averaged over templates, engine chosen per template leave-one-instance-out"
+ },
+ "BenchOracleDMMovies": {
+  "text": "0.122",
+  "value": 0.1221373723624582,
+  "source": "rev1/stats/selection_table7.csv",
+  "how": "Movies: DM column averaged over templates, engine chosen per template on the scored gold"
+ },
+ "BenchHeldDMMovies": {
+  "text": "0.123",
+  "value": 0.1232292655268237,
+  "source": "rev1/stats/selection_table7.csv",
+  "how": "Movies: DM column averaged over templates, engine chosen per template leave-one-instance-out"
+ },
+ "BenchCalVariantsMovies": {
+  "text": "30",
+  "value": 30,
+  "source": "bench/eval_movies_s.csv",
+  "how": "Movies: calibrated cascades a per-template choice picks from (decision models x LLM variants x bands)"
+ },
+ "BenchDMMovies": {
+  "text": "0.122",
+  "value": 0.12213737236245821,
+  "source": "bench/eval_*_s.csv",
+  "how": "movies: best DM, error averaged over templates"
+ },
+ "BenchLLMMovies": {
+  "text": "0.136",
+  "value": 0.1362481087970951,
+  "source": "bench/eval_*_s.csv",
+  "how": "movies: best LLM-only engine, same"
+ },
+ "BenchDMVehicles": {
+  "text": "0.395",
+  "value": 0.3951464535342094,
+  "source": "bench/eval_*_s.csv",
+  "how": "vehicles: best DM, error averaged over templates"
+ },
+ "BenchLLMVehicles": {
+  "text": "0.434",
+  "value": 0.43422806403769965,
+  "source": "bench/eval_*_s.csv",
+  "how": "vehicles: best LLM-only engine, same"
+ },
+ "BenchDMProducts": {
+  "text": "0.156",
+  "value": 0.1555823014120949,
+  "source": "bench/eval_*_s.csv",
+  "how": "products: best DM, error averaged over templates"
+ },
+ "BenchLLMProducts": {
+  "text": "0.173",
+  "value": 0.17297284077621916,
+  "source": "bench/eval_*_s.csv",
+  "how": "products: best LLM-only engine, same"
+ },
+ "RulesLateTunedMax": {
+  "text": "0.013",
+  "value": 0.0134506725252687,
+  "source": "rev1/stats/table9_ci.csv",
+  "how": "largest |late minus tuned| error, decision models pooled, mean over templates, over Movies S, Vehicles S and M"
+ },
+ "RulesMHavingTuned": {
+  "text": "0.425",
+  "value": 0.4247065527065527,
+  "source": "bench/eval_vehicles_m.csv",
+  "how": "Vehicles M, T7, tuned"
+ },
+ "RulesMHavingLate": {
+  "text": "0.315",
+  "value": 0.3145071225071225,
+  "source": "bench/eval_vehicles_m.csv",
+  "how": "Vehicles M, T7, late (probability that the count reaches k)"
+ },
+ "RulesMHavingAsIs": {
+  "text": "0.305",
+  "value": 0.3047293447293447,
+  "source": "bench/eval_vehicles_m.csv",
+  "how": "Vehicles M, T7, as-is"
+ },
+ "BenchRawGoldMin": {
+  "text": "0.006",
+  "value": 0.005813170053139605,
+  "source": "bench",
+  "how": "raw cascade minus its DM, against gold, pooled over templates: min over domain x band"
+ },
+ "BenchRawGoldMax": {
+  "text": "0.055",
+  "value": 0.05519615427908007,
+  "source": "bench",
+  "how": "same, max"
+ },
+ "BenchCalGoldAbs": {
+  "text": "0.010",
+  "value": 0.00955624337852445,
+  "source": "bench",
+  "how": "calibrated cascade: max |change| against gold"
+ },
+ "SemQueries": {
+  "text": "11",
+  "value": 11,
+  "source": "sembench/answers_*.csv; decide/sembench.py PUBLISHED",
+  "how": "SemBench queries run"
+ },
+ "SemPplxWins": {
+  "text": "10",
+  "value": 10,
+  "source": "sembench/answers_*.csv; decide/sembench.py PUBLISHED",
+  "how": "queries where raw pplx-decider >= the best published system (within 0.005)"
+ },
+ "SemMovieQueries": {
+  "text": "9",
+  "value": 9,
+  "source": "sembench/answers_*.csv; decide/sembench.py PUBLISHED",
+  "how": "SemBench Movie queries with a Llama 3.1 405B answer"
+ },
+ "SemLlamaGeq": {
+  "text": "8",
+  "value": 8,
+  "source": "sembench/answers_*.csv; decide/sembench.py PUBLISHED",
+  "how": "Movie queries where Llama 3.1 405B (token prob.) scores at least as well as raw pplx-decider (two decimals, as in the table)"
+ },
+ "SemLlamaBetter": {
+  "text": "4",
+  "value": 4,
+  "source": "sembench/answers_*.csv; decide/sembench.py PUBLISHED",
+  "how": "Movie queries where it scores strictly better"
+ },
+ "SemPairMSeven": {
+  "text": "0.74",
+  "value": 0.7376697641172265,
+  "source": "sembench/answers_pplx-decider-v1.2_pairwise.csv",
+  "how": "Movie Q7 (M7), pplx-decider deciding each pair of reviews"
+ },
+ "SemPplxMSeven": {
+  "text": "0.78",
+  "value": 0.7784371909000989,
+  "source": "sembench/answers_*.csv; decide/sembench.py PUBLISHED",
+  "how": "Movie Q7 (M7), pplx-decider, one decision per review combined"
+ },
+ "SemAccPplx": {
+  "text": "0.884",
+  "value": 0.8835836909871244,
+  "source": "sembench/decisions.csv",
+  "how": "pplx-decider-v1.2: per-decision accuracy on SemBench movie reviews"
+ },
+ "SemAucPplx": {
+  "text": "0.979",
+  "value": 0.9786256372365604,
+  "source": "sembench/decisions.csv",
+  "how": "pplx-decider-v1.2: per-decision AUROC on SemBench movie reviews"
+ },
+ "SemAccLlama": {
+  "text": "0.861",
+  "value": 0.8610515021459227,
+  "source": "sembench/decisions.csv",
+  "how": "llm-logprob:llama-3.1-405b-instruct-fp8: per-decision accuracy on SemBench movie reviews"
+ },
+ "SemAucLlama": {
+  "text": "0.974",
+  "value": 0.9742516170691776,
+  "source": "sembench/decisions.csv",
+  "how": "llm-logprob:llama-3.1-405b-instruct-fp8: per-decision AUROC on SemBench movie reviews"
+ },
+ "CeilPosUnsupMin": {
+  "text": "12\\%",
+  "value": 0.123015873015873,
+  "source": "rev1/ceilings/ceilings_atoms.csv",
+  "how": "Vehicles: min share of gold positives the text does not support"
+ },
+ "CeilPosUnsupMax": {
+  "text": "20\\%",
+  "value": 0.1952662721893491,
+  "source": "rev1/ceilings/ceilings_atoms.csv",
+  "how": "Vehicles: max of the same"
+ },
+ "CeilTowedPrecision": {
+  "text": "54\\%",
+  "value": 0.5378787878787878,
+  "source": "rev1/ceilings/ceilings_atoms.csv",
+  "how": "towed: precision of a perfect reader against gold"
+ },
+ "CeilTowedNegYes": {
+  "text": "305",
+  "value": 305,
+  "source": "rev1/ceilings/ceilings_atoms.csv",
+  "how": "towed: gold negatives whose text states a tow"
+ },
+ "CeilMovUnsup": {
+  "text": "10\\%",
+  "value": 0.0985588098558809,
+  "source": "rev1/ceilings/ceilings_atoms.csv",
+  "how": "Movies: share of fresh reviews whose snippet reads no or silent"
+ },
+ "CeilRead": {
+  "text": "394",
+  "value": 394,
+  "source": "notes/steps/E7-gold/labels.csv",
+  "how": "items read"
+ },
+ "CeilEsevenVehDiff": {
+  "text": "0.1",
+  "value": 0.0010048143475441997,
+  "source": "rev1/ceilings/ceilings_e7_compare.csv",
+  "how": "Vehicles: largest |ceiling over every decision - E7 estimate|, points"
+ },
+ "CeilEsevenMov": {
+  "text": "3.8\\%",
+  "value": 0.0377936674669868,
+  "source": "rev1/ceilings/ceilings_e7_compare.csv",
+  "how": "Movies: E7 ceiling"
+ },
+ "CeilEsevenSampleMov": {
+  "text": "6.1\\%",
+  "value": 0.0614246698679471,
+  "source": "rev1/ceilings/ceilings_e7_compare.csv",
+  "how": "Movies: E7's weighting with the panel's labels of the same sampled decisions"
+ },
+ "CeilMovFull": {
+  "text": "7.0\\%",
+  "value": 0.0696938775510204,
+  "source": "rev1/ceilings/ceilings_e7_compare.csv",
+  "how": "Movies: ceiling over every decision (text reference)"
+ },
+ "CeilEsevenCMov": {
+  "text": "5\\%",
+  "value": 0.05,
+  "source": "rev1/ceilings/ceilings_e7_strata.csv",
+  "how": "Movies stratum C: E7's sample rate of disagreement with the gold"
+ },
+ "CeilPanelCMov": {
+  "text": "34\\%",
+  "value": 0.3375594294770206,
+  "source": "rev1/ceilings/ceilings_e7_strata.csv",
+  "how": "Movies stratum C: the text reference's rate over the whole stratum"
+ },
+ "CeilCMovN": {
+  "text": "631",
+  "value": 631,
+  "source": "rev1/ceilings/ceilings_e7_strata.csv",
+  "how": "Movies stratum C: decisions"
+ },
+ "CeilReaderVehicles": {
+  "text": "0.390",
+  "value": 0.3904216301088618,
+  "source": "rev1/ceilings/ceilings_templates.csv",
+  "how": "Vehicles: perfect reader of the text against the gold, mean over templates"
+ },
+ "CeilDMVehicles": {
+  "text": "0.395",
+  "value": 0.3951464535342094,
+  "source": "rev1/stats/table7_consistent.csv",
+  "how": "Vehicles: pplx-decider (Table bench DM column), mean over templates"
+ },
+ "TMShareS": {
+  "text": "3.4\\%",
+  "value": 0.0335120643431635,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "Vehicles S: share of an atom's decisions among its 200 labels"
+ },
+ "TMShareM": {
+  "text": "0.25\\%",
+  "value": 0.0024819130585855,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "Vehicles M: the same"
+ },
+ "TMEceMax": {
+  "text": "0.021",
+  "value": 0.021328106311334173,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "max over tiers S, M and atoms of the mean ECE after Platt (10 bins)"
+ },
+ "TMTowedPrecMMin": {
+  "text": "46\\%",
+  "value": 0.4613493580988801,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "Vehicles M, towed: min over models of P(gold yes | p > 0.9)"
+ },
+ "TMTowedPrecMMax": {
+  "text": "49\\%",
+  "value": 0.4911629288578643,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "max of the same"
+ },
+ "TMTowedPrecSMin": {
+  "text": "51\\%",
+  "value": 0.5078864353312302,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "Vehicles S, towed: the same, min"
+ },
+ "TMTowedPrecSMax": {
+  "text": "55\\%",
+  "value": 0.551304347826087,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "max of the same"
+ },
+ "TMTowedKeptM": {
+  "text": "15\\%",
+  "value": 0.1482787225217752,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "Vehicles M, towed: median over models and draws of (decisions at q >= 0.5) / gold positives"
+ },
+ "TMTowedKeptS": {
+  "text": "97\\%",
+  "value": 0.966824644549763,
+  "source": "rev1/tierm/tierm_decisions.csv",
+  "how": "Vehicles S: the same"
+ },
+ "TMOracleTuned": {
+  "text": "0.380",
+  "value": 0.380165401197484,
+  "source": "rev1/tierm/tierm_rules.csv",
+  "how": "Vehicles M: tuned rule with a Platt map fit on every decision, mean over templates"
+ },
+ "TMAsIs": {
+  "text": "0.411",
+  "value": 0.4110991720183929,
+  "source": "rev1/tierm/tierm_rules.csv",
+  "how": "Vehicles M: as-is, mean over templates (decision models pooled)"
+ },
+ "TMRecordedTuned": {
+  "text": "0.432",
+  "value": 0.4318867000040717,
+  "source": "rev1/tierm/tierm_rules.csv",
+  "how": "Vehicles M: tuned rule with the 200-label maps, mean over templates"
+ },
+ "CensusDBExists": {
+  "text": "50\\%",
+  "value": 0.5019762845849802,
+  "source": "bench/instances_s.jsonl",
+  "how": "DecideBench v1 instances with an existential over related rows"
+ },
+ "CensusDBNot": {
+  "text": "13\\%",
+  "value": 0.13438735177865613,
+  "source": "bench/instances_s.jsonl",
+  "how": "DecideBench v1 instances with negation over related rows"
+ },
+ "CensusDBMulti": {
+  "text": "88\\%",
+  "value": 0.8814229249011858,
+  "source": "bench/instances_s.jsonl",
+  "how": "DecideBench v1 instances whose answers depend on more than one decision"
+ },
+ "CensusOtherTextQueries": {
+  "text": "880",
+  "value": 880,
+  "source": "notes/steps/census/census.csv",
+  "how": "text-only queries of SemBench (paper), LROBench and UDA-Bench"
+ },
+ "CensusOtherTextNonMonotone": {
+  "text": "0",
+  "value": 0,
+  "source": "notes/steps/census/census.csv",
+  "how": "of those, queries with negation or a universal over related rows"
+ },
+ "BaseModels": {
+  "text": "seven",
+  "value": 7,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "small-model baselines in Table baselines"
+ },
+ "BaseDiffMin": {
+  "text": "0.03",
+  "value": 0.0283162750979642,
+  "source": "rev1/baselines/bootstrap_s.csv",
+  "how": "min over domains: best baseline minus pplx-decider error"
+ },
+ "BaseDiffMax": {
+  "text": "0.14",
+  "value": 0.1411029056960668,
+  "source": "rev1/baselines/bootstrap_s.csv",
+  "how": "max over domains of the same"
+ },
+ "BaseWinMin": {
+  "text": "79\\%",
+  "value": 0.7870370370370371,
+  "source": "rev1/baselines/bootstrap_s.csv",
+  "how": "min over domains: share of instances where pplx-decider's error is below the best baseline's"
+ },
+ "BaseWinMax": {
+  "text": "86\\%",
+  "value": 0.8614457831325302,
+  "source": "rev1/baselines/bootstrap_s.csv",
+  "how": "max of the same"
+ },
+ "BaseVsLLMMin": {
+  "text": "0.01",
+  "value": 0.01092573573384,
+  "source": "rev1/baselines/bootstrap_s.csv",
+  "how": "min over domains: best baseline minus Llama 3.1 405B (token)"
+ },
+ "BaseVsLLMProducts": {
+  "text": "0.01",
+  "value": 0.01092573573384,
+  "source": "rev1/baselines/bootstrap_s.csv",
+  "how": "Products: best baseline minus Llama 3.1 405B (token)"
+ },
+ "BaseLRSixteenMovies": {
+  "text": "0.226",
+  "value": 0.2260865677272468,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "movies: lr-e5@1600 answer error (five draws)"
+ },
+ "BasePplxMovies": {
+  "text": "0.122",
+  "value": 0.1221373723624582,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "movies: pplx-decider-v1.2 answer error (five draws)"
+ },
+ "BasePplxSixteenMovies": {
+  "text": "0.104",
+  "value": 0.1040126730964247,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "movies: pplx-decider-v1.2@1600 answer error (five draws)"
+ },
+ "BaseLRSixteenVehicles": {
+  "text": "0.353",
+  "value": 0.3534595950177449,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "vehicles: lr-e5@1600 answer error (five draws)"
+ },
+ "BasePplxVehicles": {
+  "text": "0.395",
+  "value": 0.3951464535342094,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "vehicles: pplx-decider-v1.2 answer error (five draws)"
+ },
+ "BasePplxSixteenVehicles": {
+  "text": "0.300",
+  "value": 0.3004374226505127,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "vehicles: pplx-decider-v1.2@1600 answer error (five draws)"
+ },
+ "BaseLRSixteenProducts": {
+  "text": "0.168",
+  "value": 0.1680618706311474,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "products: lr-e5@1600 answer error (five draws)"
+ },
+ "BasePplxProducts": {
+  "text": "0.156",
+  "value": 0.1555823014120949,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "products: pplx-decider-v1.2 answer error (five draws)"
+ },
+ "BasePplxSixteenProducts": {
+  "text": "0.139",
+  "value": 0.139435257051879,
+  "source": "rev1/baselines/table6_s.csv",
+  "how": "products: pplx-decider-v1.2@1600 answer error (five draws)"
+ },
+ "BaseSixteenShareVehicles": {
+  "text": "27\\%",
+  "value": 0.2680965147453083,
+  "source": "data/bench/nhtsa.duckdb",
+  "how": "1,600 labels / complaints per atom at tier S"
+ },
+ "TRTexts": {
+  "text": "25,228",
+  "value": 25228,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "tier-S texts read by both readers' panel (one per domain item)"
+ },
+ "TRAdjudicated": {
+  "text": "3,312",
+  "value": 3312,
+  "source": "rev1/frontier/text_reference_*.parquet",
+  "how": "texts the adjudicator read"
+ },
+ "TRSubstituted": {
+  "text": "82",
+  "value": 82,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "texts the first reader's provider refused, read by a substitute model"
+ },
+ "TRKappaMin": {
+  "text": "0.78",
+  "value": 0.7834451940969595,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "min over atoms of kappa_class"
+ },
+ "TRKappaMax": {
+  "text": "0.94",
+  "value": 0.9445974684095096,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "max over atoms of kappa_class"
+ },
+ "TRFleissMin": {
+  "text": "0.75",
+  "value": 0.7513747904731094,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "min over atoms of fleiss_class"
+ },
+ "TRFleissMax": {
+  "text": "0.97",
+  "value": 0.970070036115488,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "max over atoms of fleiss_class"
+ },
+ "TRAgreeShare": {
+  "text": "97\\%",
+  "value": 0.9693311430696752,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "share of final labels on which the two readers agreed"
+ },
+ "TRAgreeEseven": {
+  "text": "91\\%",
+  "value": 0.9137055837563453,
+  "source": "rev1/frontier/text_reference_vs_e7.csv",
+  "how": "class agreement with the earlier blind reading (E7), all atoms and strata"
+ },
+ "TREsevenN": {
+  "text": "394",
+  "value": 394,
+  "source": "rev1/frontier/text_reference_vs_e7.csv",
+  "how": "decisions of the earlier reading compared"
+ },
+ "TRKappaEseven": {
+  "text": "0.86",
+  "value": 0.8625064148619522,
+  "source": "rev1/frontier/text_reference_vs_e7.csv",
+  "how": "Cohen's kappa of the class against the earlier blind reading"
+ },
+ "TRTowedPrec": {
+  "text": "0.51",
+  "value": 0.5143312101910829,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "towed: precision of the text reference against the form field"
+ },
+ "TRMoviesRecall": {
+  "text": "0.77",
+  "value": 0.7656903765690377,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "Movies: recall of the text reference against the critic's verdict"
+ },
+ "TRMoviesAmb": {
+  "text": "12.7\\%",
+  "value": 0.1272448979591836,
+  "source": "rev1/frontier/text_reference_agreement.csv",
+  "how": "Movies: share of snippets the panel labels ambiguous"
+ },
+ "TRCost": {
+  "text": "\\$49",
+  "value": 49.267,
+  "source": "rev1/frontier/summary.json",
+  "how": "API spend of the text reference (readers, adjudicator, substitute)"
+ },
+ "RefInjuryGold": {
+  "text": "12\\%",
+  "value": 0.1242603550295858,
+  "source": "rev1/frontier/llm/gpt-4.1/zero/nhtsa_s_atoms.jsonl; text_reference_vehicles.parquet",
+  "how": "GPT-4.1 (verbal): share of gold-positive injury complaints refused by the provider"
+ },
+ "RefInjuryText": {
+  "text": "15\\%",
+  "value": 0.15384615384615385,
+  "source": "rev1/frontier/llm/gpt-4.1/zero/nhtsa_s_atoms.jsonl; text_reference_vehicles.parquet",
+  "how": "the same among complaints the text reference labels injury"
+ },
+ "RefInjuryNeg": {
+  "text": "0.1\\%",
+  "value": 0.0010346611484738748,
+  "source": "rev1/frontier/llm/gpt-4.1/zero/nhtsa_s_atoms.jsonl; text_reference_vehicles.parquet",
+  "how": "the same among gold-negative injury complaints"
+ },
+ "RefGemini": {
+  "text": "one",
+  "value": 1,
+  "source": "rev1/frontier/refusals.csv",
+  "how": "Gemini 2.5 Flash (verbal): refused decisions over all tier-S decisions"
+ },
+ "PFinalDiffMin": {
+  "text": "0.02",
+  "value": 0.0223154008438818,
+  "source": "rev1/frontier/pfinal_vs_logprob_gpt-4.1.csv",
+  "how": "GPT-4.1: min over atoms of AUROC(one-word prompt) - AUROC(P(yes) at the answer after a reasoned reply)"
+ },
+ "PFinalDiffMax": {
+  "text": "0.09",
+  "value": 0.0869982394366196,
+  "source": "rev1/frontier/pfinal_vs_logprob_gpt-4.1.csv",
+  "how": "max of the same"
+ },
+ "PFinalGemAbs": {
+  "text": "0.03",
+  "value": 0.0250961538461538,
+  "source": "rev1/frontier/pfinal_vs_logprob_gemini-2.5-flash.csv",
+  "how": "Gemini 2.5 Flash: largest |AUROC difference| over atoms"
+ },
+ "ZeroGainMin": {
+  "text": "7\\%",
+  "value": 0.0717218647073628,
+  "source": "rev1/stats/label_curve/gap.csv",
+  "how": "no labels: min over domains of 1 - pplx-decider as-is / best LLM as-is"
+ },
+ "ZeroGainMax": {
+  "text": "25\\%",
+  "value": 0.2493979916468099,
+  "source": "rev1/stats/label_curve/gap.csv",
+  "how": "max of the same"
+ },
+ "CurveVehAsIs": {
+  "text": "0.45",
+  "value": 0.4490746309086,
+  "source": "rev1/stats/label_curve/curve.csv",
+  "how": "Vehicles: pplx-decider as-is, no labels"
+ },
+ "CurveVehTwentyFive": {
+  "text": "0.62",
+  "value": 0.6165832346946587,
+  "source": "rev1/stats/label_curve/curve.csv",
+  "how": "Vehicles: pplx-decider with 25 labels per atom, best rule"
+ },
+ "LDGainMin": {
+  "text": "7\\%",
+  "value": 0.0721608707828644,
+  "source": "rev1/stats/label_design/design_gap.csv",
+  "how": "same random labels for every engine: min over domains of the DM gain over the best LLM"
+ },
+ "LDGainMax": {
+  "text": "8\\%",
+  "value": 0.0786755707662503,
+  "source": "rev1/stats/label_design/design_gap.csv",
+  "how": "max of the same"
+ },
+ "VarFlipMin": {
+  "text": "0.1\\%",
+  "value": 0.0009614611260053,
+  "source": "rev1/stats/variance/flips_zero.csv",
+  "how": "min over verbal LLM x domain x run pair of the population-weighted share of yes/no answers that flip"
+ },
+ "VarFlipMax": {
+  "text": "2.5\\%",
+  "value": 0.0250557823129251,
+  "source": "rev1/stats/variance/flips_zero.csv",
+  "how": "max of the same"
+ },
+ "VarFlipTokMax": {
+  "text": "0.08\\%",
+  "value": 0.0007829931972789,
+  "source": "rev1/stats/variance/flips_logprob.csv",
+  "how": "Llama 3.1 405B (token): max over domain x run pair of the share of answers that flip"
+ },
+ "VarSample": {
+  "text": "3,000",
+  "value": 3000,
+  "source": "rev1/stats/variance/subset.csv",
+  "how": "decisions per domain in the rerun sample"
+ },
+ "VarErrMax": {
+  "text": "0.03",
+  "value": 0.0288180541509053,
+  "source": "rev1/stats/variance/answer_effect_summary_zero.csv, rev1/stats/variance/answer_effect_summary_logprob.csv",
+  "how": "largest change of an engine's answer error when the sample's decisions come from a rerun (four open LLMs)"
+ },
+ "BVPolicePos": {
+  "text": "174",
+  "value": 174,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "tier S: gold positives of police"
+ },
+ "BVMedicalPos": {
+  "text": "114",
+  "value": 114,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "tier S: gold positives of medical"
+ },
+ "BVDeathPos": {
+  "text": "3",
+  "value": 3,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "tier S: gold positives of death"
+ },
+ "BVRateMin": {
+  "text": "1.9\\%",
+  "value": 0.0191018766756032,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "tier S: min positive rate of the five new atoms"
+ },
+ "BVRateMax": {
+  "text": "9.6\\%",
+  "value": 0.0960120643431635,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "tier S: max positive rate of the five new atoms"
+ },
+ "BVCompRateMin": {
+  "text": "7.5\\%",
+  "value": 0.0752345844504021,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "tier S: min positive rate of the component atoms"
+ },
+ "BVCompRateMax": {
+  "text": "9.6\\%",
+  "value": 0.0960120643431635,
+  "source": "rev1/bench_v11/atoms.csv",
+  "how": "max of the same"
+ },
+ "BVInstances": {
+  "text": "149",
+  "value": 149,
+  "source": "rev1/bench_v11/instances_s.jsonl",
+  "how": "DecideBench v1.1 tier-S instances over the new atoms"
+ },
+ "BVCompAucMin": {
+  "text": "0.99",
+  "value": 0.9917261170806178,
+  "source": "rev1/bench_v11/component_choice_check.csv",
+  "how": "min AUROC of the decision models' component choice decisions against the component field (single-component complaints)"
+ },
+ "BVErrPplx": {
+  "text": "0.380",
+  "value": 0.3797028490107704,
+  "source": "rev1/bench_v11/table6_v11_s.csv",
+  "how": "v1.1 tier S, gold: pplx-decider answer error (held-out rule, 25 draws)"
+ },
+ "BVErrBestLLM": {
+  "text": "0.404",
+  "value": 0.4037431220514843,
+  "source": "rev1/bench_v11/table6_v11_s.csv",
+  "how": "v1.1: Mistral Large 3 with 8 examples, the best LLM-only engine"
+ },
+ "BVErrLlama": {
+  "text": "0.424",
+  "value": 0.4235687749345779,
+  "source": "rev1/bench_v11/table6_v11_s.csv",
+  "how": "v1.1: Llama 3.1 405B with token probabilities"
+ },
+ "BVGapBest": {
+  "text": "$-$0.024",
+  "value": -0.0240402730407138,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "v1.1: pplx-decider minus mistral-few, answer error (paired bootstrap)"
+ },
+ "BVGapBestLo": {
+  "text": "$-$0.054",
+  "value": -0.0543734753378331,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "95% interval, lower end"
+ },
+ "BVGapBestHi": {
+  "text": "0.011",
+  "value": 0.0107116168276945,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "95% interval, upper end"
+ },
+ "BVWinBest": {
+  "text": "0.59",
+  "value": 0.587248322147651,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "v1.1: share of instances where pplx-decider beats mistral-few (ties half)"
+ },
+ "BVGapLlama": {
+  "text": "$-$0.044",
+  "value": -0.0438659259238074,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "v1.1: pplx-decider minus llama405b-lp, answer error (paired bootstrap)"
+ },
+ "BVGapLlamaLo": {
+  "text": "$-$0.072",
+  "value": -0.0716976936343175,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "95% interval, lower end"
+ },
+ "BVGapLlamaHi": {
+  "text": "$-$0.015",
+  "value": -0.0146150454211171,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "95% interval, upper end"
+ },
+ "BVWinLlama": {
+  "text": "0.70",
+  "value": 0.697986577181208,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "v1.1: share of instances where pplx-decider beats llama405b-lp (ties half)"
+ },
+ "BVInstancesEval": {
+  "text": "149",
+  "value": 149,
+  "source": "rev1/bench_v11/gaps_v11_s.csv",
+  "how": "v1.1 tier-S instances scored"
+ },
+ "BVCascCalMax": {
+  "text": "0.006",
+  "value": 0.0055104392132134,
+  "source": "rev1/bench_v11/cascades_v11_s.csv",
+  "how": "v1.1: calibrated cascade minus its decision model, against gold, max over bands"
+ },
+ "BVCascRawMin": {
+  "text": "0.03",
+  "value": 0.0326608955747192,
+  "source": "rev1/bench_v11/cascades_v11_s.csv",
+  "how": "v1.1: raw cascade minus its decision model, against gold, min over bands"
+ },
+ "BVCascRawMax": {
+  "text": "0.06",
+  "value": 0.0574528900202956,
+  "source": "rev1/bench_v11/cascades_v11_s.csv",
+  "how": "max of the same"
+ },
+ "BVCascOwnMin": {
+  "text": "0.13",
+  "value": 0.1297469656015755,
+  "source": "rev1/bench_v11/cascades_v11_s.csv",
+  "how": "v1.1: error a raw cascade removes when scored against its own LLM, min over bands"
+ },
+ "BVCascOwnMax": {
+  "text": "0.18",
+  "value": 0.1812592258377248,
+  "source": "rev1/bench_v11/cascades_v11_s.csv",
+  "how": "max of the same"
+ },
+ "BVEscShareMax": {
+  "text": "4.6\\%",
+  "value": 0.0463186572923785,
+  "source": "rev1/bench_v11/cascades_v11_s.csv",
+  "how": "v1.1: share of an instance's decisions escalated, widest band"
+ },
+ "PcDmRelease": {
+  "text": "October 19, 2026",
+  "value": "2026-10-19",
+  "source": "rev1/postcutoff/cutoffs.csv",
+  "how": "latest release among the models (a decision model)"
+ },
+ "PcFrom": {
+  "text": "October 20",
+  "value": "2026-10-20",
+  "source": "rev1/postcutoff/cutoffs.csv",
+  "how": "first day of the slice"
+ },
+ "PcTo": {
+  "text": "November 5, 2026",
+  "value": "2026-11-05",
+  "source": "rev1/postcutoff/summary.md",
+  "how": "last day of the slice"
+ },
+ "PcComplaints": {
+  "text": "3,622",
+  "value": 3622,
+  "source": "rev1/postcutoff/summary.md",
+  "how": "complaints in the slice (tier-S filters)"
+ },
+ "PcVehicles": {
+  "text": "1,572",
+  "value": 1572,
+  "source": "rev1/postcutoff/summary.md",
+  "how": "vehicles in the slice"
+ },
+ "PcGoldPc": {
+  "text": "$-$0.015",
+  "value": -0.0153314313362786,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "slice: best DM minus best LLM (pplx-decider-v1.2 vs llama405b-lp)"
+ },
+ "PcGoldPcLo": {
+  "text": "$-$0.048",
+  "value": -0.0476369317996974,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcGoldPcHi": {
+  "text": "0.013",
+  "value": 0.013240195796731,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, upper end"
+ },
+ "PcTextPc": {
+  "text": "$-$0.011",
+  "value": -0.0111568755230261,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "slice: best DM minus best LLM (elephant-1 vs llama405b-lp)"
+ },
+ "PcTextPcLo": {
+  "text": "$-$0.035",
+  "value": -0.0354526552848601,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcTextPcHi": {
+  "text": "0.015",
+  "value": 0.0154757740472779,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, upper end"
+ },
+ "PcVElevPc": {
+  "text": "$-$0.038",
+  "value": -0.0378748331119091,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "slice: best DM minus best LLM (elephant-1 vs llama405b-lp)"
+ },
+ "PcVElevPcLo": {
+  "text": "$-$0.063",
+  "value": -0.0628978658255443,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcVElevPcHi": {
+  "text": "$-$0.008",
+  "value": -0.0077608328930411,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, upper end"
+ },
+ "PcChangeGold": {
+  "text": "0.009",
+  "value": 0.0086651014728644,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "change of the gap from tier S to the slice"
+ },
+ "PcChangeGoldLo": {
+  "text": "$-$0.029",
+  "value": -0.0288022103341511,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcChangeGoldHi": {
+  "text": "0.041",
+  "value": 0.0408967206657794,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, upper end"
+ },
+ "PcChangeText": {
+  "text": "0.002",
+  "value": 0.0024996214416233,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "change of the gap from tier S to the slice"
+ },
+ "PcChangeTextLo": {
+  "text": "$-$0.029",
+  "value": -0.0294174451388878,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcChangeTextHi": {
+  "text": "0.036",
+  "value": 0.0358206651094622,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, upper end"
+ },
+ "PcChangeVEleven": {
+  "text": "0.006",
+  "value": 0.0059910928118983,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "change of the gap from tier S to the slice"
+ },
+ "PcChangeVElevenLo": {
+  "text": "$-$0.032",
+  "value": -0.031842327031953,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcChangeVElevenHi": {
+  "text": "0.047",
+  "value": 0.046728626627621,
+  "source": "rev1/postcutoff/table6_gaps.csv",
+  "how": "95% interval, upper end"
+ },
+ "PcGoldRiseMin": {
+  "text": "0.08",
+  "value": 0.0825175118718533,
+  "source": "rev1/postcutoff/table6_engines.csv",
+  "how": "slice minus S, gold answer error, min over matched engines (v1)"
+ },
+ "PcGoldRiseMax": {
+  "text": "0.16",
+  "value": 0.15894227254816395,
+  "source": "rev1/postcutoff/table6_engines.csv",
+  "how": "max of the same"
+ },
+ "PcTowPrec": {
+  "text": "0.31",
+  "value": 0.3121827411167512,
+  "source": "rev1/postcutoff/text_reference_agreement.csv",
+  "how": "slice: share of form-gold towed=yes complaints whose narrative says towed (text reference)"
+ },
+ "PcAucChange": {
+  "text": "0.002",
+  "value": 0.0019306610420835,
+  "source": "rev1/postcutoff/decisions_gap.csv",
+  "how": "v1, gold: change of best DM minus best LLM mean AUROC from S to the slice"
+ },
+ "PcAucChangeLo": {
+  "text": "$-$0.004",
+  "value": -0.0042727660489864,
+  "source": "rev1/postcutoff/decisions_gap.csv",
+  "how": "95% interval, lower end"
+ },
+ "PcAucChangeHi": {
+  "text": "0.008",
+  "value": 0.0079328482566046,
+  "source": "rev1/postcutoff/decisions_gap.csv",
+  "how": "95% interval, upper end"
+ },
+ "SemCovQueries": {
+  "text": "25",
+  "value": 25,
+  "source": "decide/sembench_full.py COVERAGE",
+  "how": "text queries of the SemBench paper"
+ },
+ "SemCovDecisions": {
+  "text": "21",
+  "value": 21,
+  "source": "decide/sembench_full.py COVERAGE",
+  "how": "of those, queries that can be asked as yes/no, choice or score decisions"
+ },
+ "SemCovGenerate": {
+  "text": "4",
+  "value": 4,
+  "source": "decide/sembench_full.py COVERAGE",
+  "how": "queries that need generated text"
+ },
+ "SemCovGenerateShare": {
+  "text": "16\\%",
+  "value": 0.16,
+  "source": "decide/sembench_full.py COVERAGE",
+  "how": "share of the same"
+ },
+ "SemHdQueries": {
+  "text": "21",
+  "value": 21,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "SemBench text queries expressible as decisions, run with every engine"
+ },
+ "SemHdCompared": {
+  "text": "21",
+  "value": 21,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "of those, queries with a gpt-oss-120b answer"
+ },
+ "SemHdComplete": {
+  "text": "yes",
+  "value": true,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b answered every query"
+ },
+ "SemHdEOneGeq": {
+  "text": "12",
+  "value": 12,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1 matches (within 0.02) or beats gpt-oss-120b, of SemHdCompared"
+ },
+ "SemHdEOneBetter": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1 beats gpt-oss-120b by more than 0.02"
+ },
+ "SemHdEOneWorse": {
+  "text": "9",
+  "value": 9,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1 is more than 0.02 below gpt-oss-120b"
+ },
+ "SemHdPplxGeq": {
+  "text": "19",
+  "value": 19,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider matches (within 0.02) or beats gpt-oss-120b, of SemHdCompared"
+ },
+ "SemHdPplxBetter": {
+  "text": "5",
+  "value": 5,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider beats gpt-oss-120b by more than 0.02"
+ },
+ "SemHdPplxWorse": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider is more than 0.02 below gpt-oss-120b"
+ },
+ "SemHdFlashGeq": {
+  "text": "11",
+  "value": 11,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-flash matches (within 0.02) or beats gpt-oss-120b, of SemHdCompared"
+ },
+ "SemHdFlashBetter": {
+  "text": "3",
+  "value": 3,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-flash beats gpt-oss-120b by more than 0.02"
+ },
+ "SemHdFlashWorse": {
+  "text": "10",
+  "value": 10,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-flash is more than 0.02 below gpt-oss-120b"
+ },
+ "SemHdGptGeqPub": {
+  "text": "17",
+  "value": 17,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b matches or beats the best published system (Gemini 2.5 Flash)"
+ },
+ "SemHdEOneGeqPub": {
+  "text": "15",
+  "value": 15,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1 matches or beats the best published system, all queries"
+ },
+ "SemHdPplxGeqPub": {
+  "text": "17",
+  "value": 17,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider matches or beats the best published system, all queries"
+ },
+ "SemHdSelN": {
+  "text": "11",
+  "value": 11,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "Table 1: Movie, E-commerce and Cars queries on which elephant-1 matches or beats gpt-oss-120b"
+ },
+ "SemHdSelCostRatio": {
+  "text": "12.0",
+  "value": 12.00030715417632,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "Table 1 queries: gpt-oss-120b $ / elephant-1 $"
+ },
+ "SemHdSelTimeRatio": {
+  "text": "8.8",
+  "value": 8.82222347768813,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "Table 1 queries: gpt-oss-120b wall time / elephant-1 wall time"
+ },
+ "SemHdScoreEOne": {
+  "text": ".78",
+  "value": 0.7843583131047553,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1: mean of SemBench's per-query quality over the compared queries"
+ },
+ "SemHdScorePplx": {
+  "text": ".89",
+  "value": 0.8884588607811214,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider: mean of SemBench's per-query quality over the compared queries"
+ },
+ "SemHdScoreFlash": {
+  "text": ".77",
+  "value": 0.7671939972650291,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-flash: mean of SemBench's per-query quality over the compared queries"
+ },
+ "SemHdScoreGpt": {
+  "text": ".88",
+  "value": 0.8814992651489149,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b: mean of SemBench's per-query quality over the compared queries"
+ },
+ "SemHdScorePub": {
+  "text": ".88",
+  "value": 0.8752380952380951,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "best published: mean of SemBench's per-query quality over the compared queries"
+ },
+ "SemHdCostGpt": {
+  "text": "\\$10.09",
+  "value": 10.088093549999998,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b $ over the compared queries (list price, central)"
+ },
+ "SemHdTimeGptMin": {
+  "text": "333",
+  "value": 333.4806013080693,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b wall minutes over the compared queries"
+ },
+ "SemHdCostEOne": {
+  "text": "\\$0.85",
+  "value": 0.8455033786726374,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1 $ over the compared queries (A100 at $3.19/h)"
+ },
+ "SemHdCostRatioEOne": {
+  "text": "11.9",
+  "value": 11.93146450323756,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b $ / elephant-1 $, compared queries"
+ },
+ "SemHdTimeRatioEOne": {
+  "text": "8.9",
+  "value": 8.857216876722008,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b wall time / elephant-1 wall time, compared queries"
+ },
+ "SemHdCostPplx": {
+  "text": "\\$2.26",
+  "value": 2.261869539064679,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider $ over the compared queries (A100 at $3.19/h)"
+ },
+ "SemHdCostRatioPplx": {
+  "text": "4.5",
+  "value": 4.460068706779435,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b $ / pplx-decider $, compared queries"
+ },
+ "SemHdTimeRatioPplx": {
+  "text": "5.5",
+  "value": 5.487731119761491,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b wall time / pplx-decider wall time, compared queries"
+ },
+ "SemHdCostFlash": {
+  "text": "\\$0.79",
+  "value": 0.791654338672637,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-flash $ over the compared queries (A100 at $3.19/h)"
+ },
+ "SemHdCostRatioFlash": {
+  "text": "12.7",
+  "value": 12.743053447941252,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b $ / pplx-flash $, compared queries"
+ },
+ "SemHdTimeRatioFlash": {
+  "text": "8.7",
+  "value": 8.670808074823919,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "gpt-oss-120b wall time / pplx-flash wall time, compared queries"
+ },
+ "SemHdSixGapShare": {
+  "text": "82\\%",
+  "value": 0.8170094866787009,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "share of elephant-1's mean-score gap to gpt-oss-120b due to MMQA Q6a-c"
+ },
+ "SemHdEcomFpEOne": {
+  "text": "76",
+  "value": 76,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "E-com Q7: elephant-1's yes decisions on pairs the gold says differ"
+ },
+ "SemHdSixFpEOne": {
+  "text": "13",
+  "value": 13,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "MMQA Q6a-c: elephant-1's false yes decisions, total"
+ },
+ "SemHdEcomFpPplx": {
+  "text": "46",
+  "value": 46,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "E-com Q7: pplx-decider-v1.2's yes decisions on pairs the gold says differ"
+ },
+ "SemHdSixFpPplx": {
+  "text": "0",
+  "value": 0,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "MMQA Q6a-c: pplx-decider-v1.2's false yes decisions, total"
+ },
+ "SemHdEcomFpFlash": {
+  "text": "81",
+  "value": 81,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "E-com Q7: pplx-decider-flash-v1.2's yes decisions on pairs the gold says differ"
+ },
+ "SemHdSixFpFlash": {
+  "text": "46",
+  "value": 46,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "MMQA Q6a-c: pplx-decider-flash-v1.2's false yes decisions, total"
+ },
+ "SemHdEcomFpGpt": {
+  "text": "24",
+  "value": 24,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "E-com Q7: llm:gpt-oss-120b's yes decisions on pairs the gold says differ"
+ },
+ "SemHdSixFpGpt": {
+  "text": "0",
+  "value": 0,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "MMQA Q6a-c: llm:gpt-oss-120b's false yes decisions, total"
+ },
+ "SemHdEcomGold": {
+  "text": "173",
+  "value": 173,
+  "source": "rev1/sembench_headline/headline_details.csv",
+  "how": "E-com Q7: product pairs of the same category in the gold"
+ },
+ "SemLlamaEcomSeven": {
+  "text": "0.87",
+  "value": 0.868804664723032,
+  "source": "rev1/bench_v11/sembench/answers_llm-logprob_llama-3.1-405b-instruct-fp8_ecom_q7.csv",
+  "how": "E-com Q7: Llama 3.1 405B (token prob., raw rule) SemBench F1"
+ },
+ "SemHdBootN": {
+  "text": "14",
+  "value": 14,
+  "source": "rev1/sembench_headline/headline_totals.json",
+  "how": "queries that allow a paired bootstrap over rows (no LIMIT, enough gold)"
+ },
+ "SemHdBootWorse": {
+  "text": "1",
+  "value": 1,
+  "source": "rev1/sembench_headline/headline_totals.json",
+  "how": "of those, queries where elephant-1 is worse than gpt-oss-120b beyond noise"
+ },
+ "SemHdBootBetter": {
+  "text": "2",
+  "value": 2,
+  "source": "rev1/sembench_headline/headline_totals.json",
+  "how": "queries where it is better beyond noise"
+ },
+ "SemHdBootNonInf": {
+  "text": "4",
+  "value": 4,
+  "source": "rev1/sembench_headline/headline_totals.json",
+  "how": "queries where it is non-inferior (lower 95% end above -0.02)"
+ },
+ "SemHdGptPriceIn": {
+  "text": "\\$0.15",
+  "value": 0.15,
+  "source": "decide/cost_rev.py PRICES",
+  "how": "gpt-oss-120b list price, $ per M input tokens (central)"
+ },
+ "SemHdGptPriceOut": {
+  "text": "\\$0.60",
+  "value": 0.6,
+  "source": "decide/cost_rev.py PRICES",
+  "how": "gpt-oss-120b list price, $ per M output tokens (central)"
+ },
+ "SemHdCostRatioLow": {
+  "text": "3.2",
+  "value": 3.203822209738099,
+  "source": "rev1/sembench_headline/headline_totals.json",
+  "how": "gpt-oss-120b $ / elephant-1 $ at gpt-oss-120b's cheapest list price"
+ },
+ "SemHdCostRatioHigh": {
+  "text": "20.1",
+  "value": 20.13676743282656,
+  "source": "rev1/sembench_headline/headline_totals.json",
+  "how": "the same at gpt-oss-120b's dearest list price"
+ },
+ "SemHdPriceEOne": {
+  "text": "\\$0.035",
+  "value": 0.035,
+  "source": "decide/cost_rev.py DM_LIST_PRICE",
+  "how": "$ per M input tokens: elephant-1 central (Baseten Model APIs, elephant-1 (Base Labs))"
+ },
+ "SemHdPricePplx": {
+  "text": "\\$0.10",
+  "value": 0.1,
+  "source": "decide/cost_rev.py DM_LIST_PRICE",
+  "how": "$ per M input tokens: pplx-decider-v1.2 central (no API; Baseten mammoth-1 (27B) central and high, TypeSafe Jev 1.14 low)"
+ },
+ "SemHdPriceJev": {
+  "text": "\\$0.042",
+  "value": 0.042,
+  "source": "decide/cost_rev.py DM_LIST_PRICE",
+  "how": "$ per M input tokens: pplx-decider-v1.2 low (no API; Baseten mammoth-1 (27B) central and high, TypeSafe Jev 1.14 low)"
+ },
+ "SemHdCostSelfEOne": {
+  "text": "\\$1.43",
+  "value": 1.4279789492557569,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "elephant-1 $ over the compared queries on one A100 kept busy at $3.19/h"
+ },
+ "SemHdCostSelfPplx": {
+  "text": "\\$10.40",
+  "value": 10.399968278488014,
+  "source": "rev1/sembench_headline/wide.csv",
+  "how": "pplx-decider $ over the compared queries on one A100 kept busy at $3.19/h"
+ },
+ "CensusExprSemBench": {
+  "text": "21",
+  "value": 21,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "SemBench (paper, text): queries decision questions can answer"
+ },
+ "CensusExprSemBenchN": {
+  "text": "25",
+  "value": 25,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "SemBench (paper, text): text-only queries"
+ },
+ "CensusExprSemBenchShare": {
+  "text": "84\\%",
+  "value": 0.84,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "SemBench (paper, text): share decision questions can answer"
+ },
+ "CensusExprLROOne": {
+  "text": "221",
+  "value": 221,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench, one operator: queries decision questions can answer"
+ },
+ "CensusExprLROOneN": {
+  "text": "290",
+  "value": 290,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench, one operator: text-only queries"
+ },
+ "CensusExprLROOneShare": {
+  "text": "76\\%",
+  "value": 0.7621,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench, one operator: share decision questions can answer"
+ },
+ "CensusExprLROSeveral": {
+  "text": "54",
+  "value": 54,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench, several operators: queries decision questions can answer"
+ },
+ "CensusExprLROSeveralN": {
+  "text": "60",
+  "value": 60,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench, several operators: text-only queries"
+ },
+ "CensusExprLROSeveralShare": {
+  "text": "90\\%",
+  "value": 0.9,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench, several operators: share decision questions can answer"
+ },
+ "CensusExprUDA": {
+  "text": "33",
+  "value": 33,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "UDA-Bench (text): queries decision questions can answer"
+ },
+ "CensusExprUDAN": {
+  "text": "505",
+  "value": 505,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "UDA-Bench (text): text-only queries"
+ },
+ "CensusExprUDAShare": {
+  "text": "6.5\\%",
+  "value": 0.0653,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "UDA-Bench (text): share decision questions can answer"
+ },
+ "CensusExprAll": {
+  "text": "329",
+  "value": 329,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "all: queries decision questions can answer"
+ },
+ "CensusExprAllN": {
+  "text": "880",
+  "value": 880,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "all: text-only queries"
+ },
+ "CensusExprAllShare": {
+  "text": "37\\%",
+  "value": 0.3739,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "all: share decision questions can answer"
+ },
+ "CensusExprJudged": {
+  "text": "91",
+  "value": 91,
+  "source": "rev1/sembench_headline/census_agreement.json",
+  "how": "queries whose class needed judgment (LROBench imputations), given to two frontier LLMs"
+ },
+ "CensusExprJudgedAgree": {
+  "text": "88",
+  "value": 88,
+  "source": "rev1/sembench_headline/census_agreement.json",
+  "how": "of those, queries on which the two LLMs agree"
+ },
+ "CensusExprValidN": {
+  "text": "95",
+  "value": 95,
+  "source": "rev1/sembench_headline/census_agreement.json",
+  "how": "stratified sample of rule-classified queries checked by both LLMs"
+ },
+ "CensusExprValidAgree": {
+  "text": "92",
+  "value": 92,
+  "source": "rev1/sembench_headline/census_agreement.json",
+  "how": "of those, queries on which both LLMs agree with the rule"
+ },
+ "CensusExprLROShare": {
+  "text": "79\\%",
+  "value": 0.7857142857142857,
+  "source": "rev1/sembench_headline/census_expressible.csv",
+  "how": "LROBench (one and several operators): share decision questions can answer"
+ },
+ "LinTThreeShare": {
+  "text": "15\\%",
+  "value": 0.14922480620155038,
+  "source": "rev1/escalation/lineage_t3.csv",
+  "how": "Vehicles S, T3: share of gold-positive vehicles whose gold changes if the two complaints must differ"
+ },
+ "LinDupErrMax": {
+  "text": "0.7\\%",
+  "value": 0.006582065188773578,
+  "source": "rev1/escalation/lineage_dups.csv",
+  "how": "largest relative change of late-rule errors when duplicated narratives share one decision (tiers S and M)"
+ }
+}

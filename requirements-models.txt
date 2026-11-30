@@ -1,0 +1,6 @@
+# Only to retrain the small-model baselines (decide/baselines.py), which also downloads models from Hugging Face.
+-r requirements.txt
+torch==2.12.0
+transformers==4.57.6
+sentence-transformers==3.4.1
+gliclass==0.1.17

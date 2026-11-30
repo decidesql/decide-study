@@ -1,0 +1,395 @@
+label_id,item_id,atom,stratum,gold,p,llm,label,reason
+0d2a8d,11339334,crash,A,1,0.0098,0,silent,engine damaged beyond repair; no crash
+1b3917,11316508,crash,A,1,0.0008,0,silent,hard brake pedal; no crash
+358388,11611258,crash,A,1,0.0052,0,silent,unintended acceleration; no crash mentioned
+366a30,11537190,crash,A,1,0.0027,0,silent,"leaks, check engine light; no crash"
+3715e7,11318652,crash,A,1,0.0768,0,silent,"worn valve guides; earlier car's failure, no accident"
+44eea8,11492347,crash,A,1,0.0011,0,silent,surveillance and voices; no crash
+6a961f,11627063,crash,A,1,0.0135,0,silent,"seat slides, coolant leaks; no crash"
+6ee936,11498700,crash,A,1,0.002,0,silent,"electrical failure, jump starts; no crash"
+6fa326,11408582,crash,A,1,0.0168,0,silent,"collision sensor light, recall; no crash"
+a5ebdc,11327382,crash,A,1,0.0055,0,silent,"car stopped on freeway, towed; no crash"
+ba1d67,11447806,crash,A,1,0.0201,0,silent,"car locks up, loses fluids; no crash"
+bf5703,11443230,crash,A,1,0.0112,0,silent,power steering failure; no crash
+c1f05a,11343244,crash,A,1,0.0018,0,silent,brake pad wear; no crash
+c25d67,11607990,crash,A,1,0.0262,0,silent,rusted undercarriage failure on a street; no crash
+cbff00,11518456,crash,A,1,0.0032,0,silent,vehicle stolen; no collision mentioned
+d28634,11471282,crash,A,1,0.0063,0,silent,"transmission failure, stranded; no crash"
+d8a095,11570693,crash,A,1,0.0075,0,silent,"StabiliTrak warning, loss of power; no crash"
+e5312d,11492511,crash,A,1,0.0021,0,silent,surveillance bug and poor design; no crash
+f82f6c,11433250,crash,A,1,0.0032,0,silent,power steering stiff; no crash
+fe50e4,11343477,crash,A,1,0.0057,0,silent,spongy brake pedal; no crash
+07c7ec,11522514,crash,B,0,0.9952,1,yes,collided with a parked car
+1cb8b5,11441215,crash,B,0,0.9323,1,yes,"hit a cement median, damaged the rim"
+2bb042,11575338,crash,B,0,0.9714,1,yes,vehicle crashed into the garage wall
+2cffe7,11459830,crash,B,0,0.9832,1,yes,vehicle rolled 3.5 times at 70 mph
+387452,11540750,crash,B,0,0.9945,1,yes,struck a parked vehicle while reversing
+432965,11396259,crash,B,0,0.9475,1,yes,slid and hit a sidewalk hard enough to deploy the airbag
+4e4eb2,11555563,crash,B,0,0.9853,1,yes,parking assistant collided with another vehicle
+51f54e,11566921,crash,B,0,0.9539,1,yes,reversed into a tree
+544085,11486203,crash,B,0,0.9016,1,ambiguous,parked truck rolled back until it hit a curb; minor contact
+70eebb,11474805,crash,B,0,0.966,1,yes,slammed into a curb causing $1700 damage
+742d1a,11300951,crash,B,0,0.9987,1,yes,car hit a van at a red light
+7b250e,11553614,crash,B,0,0.9674,1,yes,reversed and hit a pole
+b61c23,11448944,crash,B,0,0.9378,1,yes,"son got into an accident, damaged front end"
+b8027e,11559598,crash,B,0,0.9877,1,yes,got into a fender bender
+b95fe2,11507313,crash,B,0,0.9945,1,yes,rear-ended by a pickup truck at a red light
+d64db6,11458078,crash,B,0,0.9781,1,yes,car rolled over in an accident
+d889d4,11439610,crash,B,0,0.9497,1,yes,ran into a ditch and hit a fence post
+e54346,11486268,crash,B,0,0.9931,1,yes,history report shows a serious accident before purchase
+022afd,11491462,crash,C,1,0.5785,0,ambiguous,"braked and license plate got bent, says it was not an actual accident"
+0ea4e6,11444235,crash,C,0,0.2975,1,silent,"lost control at 50 mph, ended up at roadside; no collision"
+0fd201,11309839,crash,C,0,0.4549,1,ambiguous,steering shuddered and truck drove into a snowbank
+219ba6,11298107,crash,C,1,0.2359,0,ambiguous,"rolling truck's door knocked the owner down and trailer jackknifed; collision with a person, not a crash in the usual sense"
+255d58,11475709,crash,C,0,0.6003,1,ambiguous,"unattended car rolled into an embankment, then driven back; minor contact"
+27f00e,11446752,crash,C,0,0.3571,1,silent,video link and almost killed my family; no crash stated
+2a002e,11466736,crash,C,0,0.3266,1,silent,engine failure and smoke; driver twisted ankle leaving car; no crash
+37fc8c,11378125,crash,C,0,0.4774,1,silent,cracked dash over the airbag; no crash
+577c79,11504402,crash,C,0,0.5226,1,ambiguous,motor home's unretracted steps hit a fence post; minor contact
+57b55e,11506704,crash,C,0,0.4105,1,ambiguous,mentions an earlier repair after a small collision; complaint is about a warning and repossession
+78c43a,11601401,crash,C,0,0.7388,1,yes,car was struck while parked in one earlier accident
+90cea9,11460149,crash,C,0,0.7559,1,yes,car got sideswiped while stalled in traffic
+98b76f,11489336,crash,C,0,0.5674,1,ambiguous,parked vehicle rolled through a yard into the woods and was towed; no impact stated
+af0cc4,11615638,crash,C,0,0.6111,1,ambiguous,"transfer case exploded, debris damaged other vehicles; no collision of the truck itself"
+c08c00,11603258,crash,C,0,0.5,1,ambiguous,dealer blamed a minor rear-end accident; indirect
+cb7aad,11482254,crash,C,0,0.2612,1,silent,engine exploded and car stopped on the berm; no collision
+d22dac,11619675,crash,C,0,0.721,1,yes,"car ran over a curb at speed, battery destroyed, written off"
+d67a6a,11465966,crash,C,0,0.5,1,ambiguous,mentions an earlier collision repair; the complained-of event (steering seizure) has no crash
+f6fad8,11376073,crash,C,1,0.3168,0,silent,"ball joint broke at 55 mph, thankful to be alive; no collision stated"
+f9b4e9,11514299,crash,C,0,0.7641,1,yes,hit the car in front at 5 mph
+031bba,11465624,crash,D,0,0.0262,0,silent,stalling; no crash
+0b54a2,11337341,crash,D,1,0.9595,1,yes,unattended car rolled into a wall
+0eefc8,11315337,crash,D,0,0.009,0,silent,tire losing pressure; no crash
+150dc8,11364293,crash,D,0,0.0037,0,silent,collision-braking sensor fault; no crash
+2d4d15,11296828,crash,D,1,0.9294,1,yes,car smashed through the garage door and wall
+35ebd7,11611921,crash,D,0,0.001,0,silent,rod knock; no crash
+3958e3,11467591,crash,D,1,0.913,1,ambiguous,"vehicle fishtailed, veered into oncoming traffic and left the road; no impact stated"
+58f6cd,11322947,crash,D,0,0.0033,0,silent,fire while parked; no crash
+5bd81c,11505076,crash,D,0,0.0737,0,no,stiff brakes almost caused accidents
+5eface,11556301,crash,D,0,0.034,0,no,sunroof exploded and almost caused a crash
+6065a6,11450971,crash,D,1,0.9992,1,yes,rear-ended and crashed into the car ahead
+6f64e8,11486619,crash,D,1,0.9984,1,yes,hit a car that ran a stop sign
+7efc36,11576454,crash,D,1,0.9968,1,yes,slid downhill and collided with a tree
+a154ce,11608991,crash,D,1,0.9323,1,yes,rear-ended the vehicle in front
+c0c4a2,11428400,crash,D,0,0.0016,0,silent,dark gauges could lead to an accident; no crash
+c15d2d,11405982,crash,D,1,0.9988,1,yes,rear-ended and shoved into the car ahead
+dbde58,11615893,crash,D,0,0.0024,0,silent,engine coolant leak; no crash
+de4e5c,11310067,crash,D,1,0.999,1,yes,rear-ended the vehicle in front
+e43e8f,11491610,crash,D,0,0.0048,0,silent,cracked dashboard; no crash
+f65a28,11552705,crash,D,1,0.9808,1,yes,car was involved in an accident
+14d78e,11421729,fire,A,1,0.034,0,silent,burning smell only; no fire
+23c3be,11562436,fire,A,1,0.0482,0,silent,coolant hose melts in summer heat; no fire
+29262b,11388359,fire,A,1,0.0906,0,silent,"engine smoking from coolant leak, undrivable; no fire"
+2fe378,11535530,fire,A,1,0.0503,0,no,headlight wiring is only a potential fire hazard
+355af9,11419562,fire,A,1,0.0906,0,ambiguous,headlight wires found brittle and burnt; no fire stated
+76b2f7,11445985,fire,A,1,0.0273,0,silent,white smoke from a blown engine; no fire mentioned
+7b3da6,11300772,fire,A,1,0.0525,0,silent,electrical smoke odor only; no fire
+89c2dd,11402532,fire,A,1,0.0273,0,silent,recall could melt wires; heat and fumes in cab; no fire occurred or mentioned
+b37736,11452869,fire,A,1,0.0622,0,ambiguous,could smell and see the brakes burning; no vehicle fire as such
+bba04f,11447074,fire,A,1,0.0017,0,silent,stalling ignition switch; no fire
+f12b5c,11616045,fire,B,0,0.9351,1,yes,"smoke, engine combusted and parts under the hood melted"
+0889e9,11512207,fire,C,0,0.6003,1,ambiguous,catalytic converter burnout from overheating; failure or fire unclear
+20ef82,11543527,fire,C,0,0.2525,1,ambiguous,two transfer units burned up; failure or fire unclear
+426312,11415315,fire,C,1,0.2048,0,silent,overheating and smoke only; no fire
+55f16a,11391016,fire,C,1,0.2048,0,silent,smoke from engine compartment only; no fire
+70d2e0,11433747,fire,C,0,0.2123,1,ambiguous,smoke from burning transmission fluid; no fire as such
+b29aa9,11325704,fire,C,1,0.4661,0,silent,smoke from under the hood only; no fire
+c6cb30,11320220,fire,C,0,0.2441,1,ambiguous,"burned window switch, hot burning smell, smoke; no fire stated"
+0ef51f,11557446,fire,D,1,0.9969,1,yes,car set on fire
+15834a,11505893,fire,D,0,0.001,0,silent,airbag deployed and car struck a tree; no fire
+1f7855,11307865,fire,D,0,0.0012,0,silent,wipers failed; no fire
+276e14,11553426,fire,D,1,0.9979,1,yes,"flames from the rear wheel, extinguished"
+4041c6,11542957,fire,D,1,0.9981,1,yes,"fire under the glove box, extinguished by fire department"
+48709f,11530240,fire,D,0,0.0017,0,silent,waiting for a recall repair; no fire
+4e815a,11633449,fire,D,0,0.0037,0,silent,coolant line leak; no fire
+5aeb96,11535665,fire,D,1,0.9981,1,yes,vehicle caught fire while driving
+70f32e,11395317,fire,D,0,0.0326,0,no,speaker light short; fire only as a hypothetical
+79b8a8,11542767,fire,D,0,0.0026,0,silent,van rolled down driveway; no fire
+7d8e9c,11501234,fire,D,1,0.9945,1,yes,fire department extinguished a small engine fire
+971f0d,11480946,fire,D,1,0.9992,1,yes,vehicle caught fire and was incinerated
+995298,11607154,fire,D,0,0.0161,0,no,water leak; fire only as a potential concern
+b9f2ea,11576486,fire,D,0,0.0015,0,silent,stalling; no fire
+bb4d3a,11365364,fire,D,1,0.9984,1,yes,car caught fire on the freeway
+d3c620,11471925,fire,D,1,0.9984,1,yes,"vehicle erupted in fire, flames under hood"
+d816a4,11563770,fire,D,0,0.0016,0,silent,tail lights broke again; no fire
+d98de9,11593148,fire,D,0,0.0008,0,silent,"deceleration and engine failure, towed; no fire"
+e6d156,11608834,fire,D,1,0.9962,1,yes,car burst into flames after flipping
+f115f4,11414433,fire,D,1,0.9989,1,yes,vehicle caught fire in a parking lot
+080e00,11353573,injury,A,1,0.0286,0,silent,rear-ended at 40 mph; no injury stated
+0abaae,11320962,injury,A,1,0.002,0,silent,"door latch failures, door swung open while turning; no injury mentioned"
+0b778e,11539221,injury,A,1,0.009,0,silent,car flipped twice onto a guardrail; no injury stated
+0e2f11,11548805,injury,A,1,0.0388,0,silent,"minor impact, passenger lurched forward; no injury stated"
+1a6594,11478674,injury,A,1,0.0229,0,silent,motorcycle crashed on the road; no injury stated
+1bef9c,11443230,injury,A,1,0.0019,0,silent,power steering failure; no injury
+32d570,11490509,injury,A,1,0.005,0,silent,brakes failed and car hit the vehicle ahead; no injury stated
+345853,11570643,injury,A,1,0.0022,0,silent,car slowed on highway; no injury
+604786,11444235,injury,A,1,0.0059,0,silent,"lost control, ended at roadside; no injury"
+6d279e,11349393,injury,A,1,0.0312,0,silent,airbag did not deploy in an accident; no injury stated
+6e33ad,11386891,injury,A,1,0.0326,0,silent,"brake failure, hit walls, major damage; no injury stated"
+7b72cb,11405982,injury,A,1,0.0286,0,silent,"rear-ended at 40 mph, car totaled; no injury stated"
+7d6ecc,11396138,injury,A,1,0.0118,0,silent,accident on interstate after brakes locked; no injury mentioned
+abd980,11446057,injury,A,1,0.0461,0,silent,severe frontal collision; no injury stated
+aecb37,11343244,injury,A,1,0.0007,0,silent,brake pad wear; no injury
+be03fb,11352695,injury,A,1,0.0405,0,silent,"drove into a divider, thanks God family not killed; no injury stated"
+c373f1,11433250,injury,A,1,0.0009,0,silent,power steering stiff; no injury mentioned
+d0d6bd,11419699,injury,A,1,0.0596,0,ambiguous,"says no one injured, but driver unconscious for a minute with back pain"
+db32b9,11626491,injury,A,1,0.0013,0,silent,"inoperable vehicle, burning smell; no injury"
+e8d4f0,11627063,injury,A,1,0.0023,0,silent,"seat slides, coolant leaks; no injury"
+0ae300,11351950,injury,B,0,0.9931,1,yes,lift gate caused several minor injuries
+1a7b61,11441332,injury,B,0,0.9629,1,yes,"husband hit his chin, jaw hurting"
+1fdf23,11627560,injury,B,0,0.9094,1,ambiguous,"illness from fuel fumes, hospital visits, lung diagnosis; illness rather than injury"
+255ff3,11412868,injury,B,0,0.9859,1,yes,"seat belt caused chest pain, treated for injuries"
+4c534e,11515227,injury,B,0,0.9702,1,ambiguous,oven glass shards struck her legs; injury not stated
+5ef51e,11515256,injury,B,0,0.9984,1,yes,struck his head causing several injuries
+645846,11387602,injury,B,0,0.9832,1,yes,"bruised hand, small concussion, rash"
+70a7b3,11365058,injury,B,0,0.9771,1,yes,"airbag burst vessels in eye, impaired hearing, knocked out"
+729254,11512824,injury,B,0,0.9612,1,yes,little cuts on face and arms
+9282df,11544243,injury,B,0,0.9351,1,yes,"children poisoned by carbon monoxide, seizure, medics called"
+a14bdf,11475549,injury,B,0,0.9378,1,yes,shattered sunroof caused cuts
+ba4114,11493325,injury,B,0,0.9612,1,yes,"grandson choked by seat belt, red marks, taken to emergency"
+e41433,11348403,injury,B,0,0.9539,1,yes,feet impaled and hands cut by shattered glass
+043394,11589572,injury,C,0,0.4661,1,ambiguous,vehicle fire; coughs from breathing fumes and distress; no physical injury stated beyond coughs
+0a192c,11552973,injury,C,1,0.2359,0,ambiguous,"accident with airbag deployment; no own injury stated, but compares to a trooper being more severely injured"
+0c5af0,11439042,injury,C,0,0.4215,1,ambiguous,visor came loose and hit driver in the face; no injury stated
+15d445,11300772,injury,C,1,0.2612,0,ambiguous,"nausea from electrical smoke odor, no medical attention; illness rather than injury"
+26558d,11539389,injury,C,0,0.7475,1,yes,headrest pushed driver forward causing neck pain
+383526,11469251,injury,C,0,0.3266,1,ambiguous,"brake jerks hurt her existing back fracture; pain, no new injury stated"
+60551b,11569996,injury,C,1,0.6532,0,ambiguous,passenger hit the door panel and glass in a 45 mph side impact; injury not stated
+68613c,11485922,injury,C,0,0.4105,1,ambiguous,nausea and headaches from vent powder; health symptoms rather than a stated injury
+6ef9b6,11349789,injury,C,1,0.6734,0,ambiguous,liftgate closed and struck a person; injury not stated
+7281a2,11621373,injury,C,0,0.2525,1,ambiguous,AC fumes cause respiratory problems; illness rather than injury
+81e30e,11453480,injury,C,1,0.3782,0,silent,"crashed and flipped over; only panic and loss of car, no physical injury mentioned"
+87586f,11491751,injury,C,0,0.5,1,yes,neck still hurting from the brake lock-up
+b205c5,11521081,injury,C,0,0.7559,1,yes,other driver and son had sore necks
+ba2048,11326395,injury,C,0,0.2441,1,silent,airbag light; mentions others' injuries only
+bc1e93,11497478,injury,C,1,0.4549,0,yes,complains of a cracked sternum from the side impact
+bf00c3,11450696,injury,C,1,0.4437,0,ambiguous,"hatch closed on her back, shoulder and foot; injury not stated"
+c330a0,11595807,injury,C,0,0.4326,1,ambiguous,headrest hit driver in the head; no injury stated
+d516f2,11627614,injury,C,0,0.3266,1,ambiguous,"lost control, caused an accident, nearly killed; no injury stated"
+0916e4,11470607,injury,D,1,0.9956,1,yes,"burned hair and skin, paramedics checked burns"
+182b96,11472437,injury,D,0,0.0008,0,no,seat belt locks up; states no accidents
+210fa1,11608670,injury,D,0,0.001,0,silent,harsh transmission shifts; no injury
+291b01,11569381,injury,D,0,0.0009,0,silent,tire wear; no injury
+2d17fd,11579990,injury,D,1,0.9993,1,yes,both occupants injured and taken to hospital
+6bbdbb,11426678,injury,D,1,0.9991,1,yes,whiplash and leg injuries
+728b79,11595954,injury,D,0,0.0011,0,silent,inverter and brake malfunctions; no injury
+736e87,11495271,injury,D,1,0.979,1,yes,"liftgate struck husband's shoulder, minor injuries"
+837e3e,11619338,injury,D,0,0.0008,0,silent,engine overheated; no injury
+8904d5,11435218,injury,D,0,0.0017,0,no,tire tread separated; fortunately he kept control
+8aca7d,11301646,injury,D,1,0.9995,1,yes,occupants injured in a chain-reaction crash
+91f749,11631648,injury,D,1,0.9962,1,yes,"unknown injuries to her feet, medical attention given"
+a25c52,11331968,injury,D,1,0.9943,1,yes,"shoulder tear, herniated disk, lacerations"
+c0bca0,11560135,injury,D,1,0.9882,1,yes,driver sustained a concussion
+c93661,11502290,injury,D,0,0.0007,0,silent,washer nozzles; no injury
+cf5911,11444462,injury,D,1,0.9993,1,yes,knee and head injuries
+d0888b,11339973,injury,D,0,0.0007,0,silent,revving without accelerating; no injury
+dda4c6,11505076,injury,D,0,0.0027,0,silent,"stiff brakes, near accidents; no injury"
+e90ea3,11485665,injury,D,1,0.9992,1,yes,"head and neck injuries, hospital"
+edfe56,11324716,injury,D,0,0.001,0,silent,"warning lights, car towed; no injury"
+082f86,2490687,positive,A,1,0.0461,0,no,
+1648a7,1927193,positive,A,1,0.0141,0,no,
+1a3b2d,1381928,positive,A,1,0.0168,0,no,
+33ad6c,2314307,positive,A,1,0.0461,0,no,
+33fb98,102704422,positive,A,1,0.0219,0,no,
+36e12f,2262649,positive,A,1,0.0984,0,ambiguous,
+54cd51,2203643,positive,A,1,0.0649,0,no,
+5f1350,2298726,positive,A,1,0.0356,0,no,
+74909c,2856876,positive,A,1,0.0572,0,ambiguous,
+82b1cf,825677,positive,A,1,0.0984,0,no,
+838569,2132082,positive,A,1,0.025,0,no,
+88d297,2098828,positive,A,1,0.0737,0,no,
+a1fac9,2556635,positive,A,1,0.0201,0,no,
+a95fce,2385792,positive,A,1,0.0706,0,no,
+ac5081,2711721,positive,A,1,0.0906,0,no,
+b388ef,2198596,positive,A,1,0.0944,0,no,
+bd924e,102761866,positive,A,1,0.0649,0,no,
+c289ff,102692719,positive,A,1,0.0219,0,no,
+dcc02c,2099161,positive,A,1,0.0906,0,no,
+f6fad9,2204374,positive,A,1,0.034,0,no,
+059a8c,144166,positive,B,0,0.9674,1,yes,
+18f074,2475651,positive,B,0,0.9016,1,ambiguous,
+1b1431,1325545,positive,B,0,0.9404,1,ambiguous,
+1c9d18,1216007,positive,B,0,0.9475,0,no,
+38fa51,2386087,positive,B,0,0.9956,1,yes,
+410441,2179833,positive,B,0,0.9877,1,yes,
+4923c7,2255342,positive,B,0,0.9702,1,ambiguous,
+571a14,142869,positive,B,0,0.9428,1,yes,
+76d173,1755320,positive,B,0,0.9016,0,ambiguous,
+8728e6,1497537,positive,B,0,0.9199,0,ambiguous,
+8fd35b,1755390,positive,B,0,0.9612,1,ambiguous,
+917b64,2177519,positive,B,0,0.9539,1,yes,
+96d392,102690027,positive,B,0,0.9846,1,yes,
+9ace99,2573560,positive,B,0,0.9738,1,yes,
+cf39fa,1212962,positive,B,0,0.9892,1,yes,
+df3345,2256557,positive,B,0,0.966,1,yes,
+e38cf7,240297,positive,B,0,0.913,1,ambiguous,
+ec0072,2808245,positive,B,0,0.9865,1,yes,
+f2ee80,2204212,positive,B,0,0.9965,1,ambiguous,
+fd79c0,1356388,positive,B,0,0.9738,0,ambiguous,
+002acc,17985,positive,C,1,0.4661,0,ambiguous,
+0cf6c7,2151220,positive,C,1,0.3571,0,ambiguous,
+2c5c9e,1497549,positive,C,1,0.3676,0,ambiguous,
+318d60,1620391,positive,C,1,0.2441,0,ambiguous,
+31e06f,2388437,positive,C,1,0.2882,0,yes,
+3b3d29,2386305,positive,C,1,0.7877,0,ambiguous,
+4ed07a,1789105,positive,C,1,0.5339,0,ambiguous,
+56febd,2157862,positive,C,1,0.5895,0,ambiguous,
+6393f8,1500743,positive,C,0,0.7475,1,no,
+7303e0,2313922,positive,C,1,0.6003,0,yes,
+99db6e,2251142,positive,C,0,0.6429,1,no,
+a07697,2490684,positive,C,1,0.4326,0,silent,
+b594f3,102697963,positive,C,1,0.6532,0,ambiguous,
+c56f98,2384822,positive,C,1,0.5563,0,ambiguous,
+dcdac8,2236246,positive,C,1,0.2882,0,ambiguous,
+dfdc14,1672444,positive,C,1,0.7559,0,ambiguous,
+e05d3b,2122501,positive,C,1,0.3468,0,ambiguous,
+e13f2b,2540378,positive,C,1,0.4326,0,ambiguous,
+e387ad,102734704,positive,C,1,0.6532,0,ambiguous,
+fec7b5,102730027,positive,C,0,0.73,1,ambiguous,
+032f6e,2706386,positive,D,1,0.9981,1,yes,
+04cbf0,2367379,positive,D,1,0.9877,1,yes,
+061c29,2386383,positive,D,0,0.0112,0,no,
+0620e2,1620349,positive,D,0,0.0442,0,no,
+0725c1,2551462,positive,D,1,0.9644,1,yes,
+0a3238,2615596,positive,D,1,0.9945,1,yes,
+0a9456,1865064,positive,D,0,0.0596,0,no,
+0baea2,2547383,positive,D,0,0.0572,0,no,
+0e9254,2538980,positive,D,1,0.9979,1,yes,
+1362fd,1755024,positive,D,0,0.0737,0,no,
+1a149a,1362210,positive,D,1,0.991,0,yes,
+1b31b6,2297106,positive,D,1,0.9674,1,yes,
+2bd356,2370066,positive,D,0,0.0461,0,no,
+31181f,2604219,positive,D,1,0.9688,1,ambiguous,
+32d7d2,2510608,positive,D,0,0.0737,0,no,
+42c14c,1497214,positive,D,0,0.0286,0,no,
+461364,102660111,positive,D,0,0.0031,0,no,
+4813f2,1620344,positive,D,0,0.0622,0,no,
+494e4c,850957,positive,D,1,0.9982,1,yes,
+4b9d58,11788,positive,D,0,0.0129,0,no,
+4dc82b,2807587,positive,D,1,0.9674,1,yes,
+4e1b50,1500763,positive,D,0,0.0286,0,no,
+5913e4,2313529,positive,D,1,0.9928,1,yes,
+5a34ce,829526,positive,D,1,0.9979,1,yes,
+5e947c,165592,positive,D,0,0.0273,0,no,
+5fe053,197775,positive,D,1,0.9948,1,yes,
+678f4e,1755407,positive,D,0,0.002,0,no,
+688642,102704814,positive,D,1,0.996,1,yes,
+6ed391,1381537,positive,D,0,0.0094,0,no,
+75c9da,102779377,positive,D,1,0.9945,1,yes,
+768697,1867620,positive,D,0,0.0135,0,no,
+7e660b,2532540,positive,D,1,0.9967,1,yes,
+8476a1,2229129,positive,D,1,0.9351,1,ambiguous,
+858052,2521380,positive,D,1,0.9263,1,ambiguous,
+895a49,1724199,positive,D,0,0.0176,0,no,
+89af4c,2016816,positive,D,1,0.9978,1,yes,
+8c5e1b,2808503,positive,D,0,0.0031,0,no,
+8f081a,2386003,positive,D,0,0.087,0,no,
+9a2956,1743553,positive,D,0,0.0024,0,no,
+9ac3fb,2050854,positive,D,0,0.0069,0,no,
+9ef336,2515368,positive,D,1,0.9839,1,yes,
+a18827,2336927,positive,D,1,0.9674,1,yes,
+a5ed98,2550077,positive,D,1,0.9892,1,yes,
+ac4e62,2659339,positive,D,1,0.998,1,yes,
+acb7f7,1391547,positive,D,0,0.0649,0,ambiguous,
+b1b073,2538582,positive,D,1,0.9987,1,yes,
+b3703e,1209959,positive,D,0,0.0141,0,no,
+b48fdd,2789225,positive,D,1,0.9846,1,yes,
+b69614,1869759,positive,D,0,0.0161,0,no,
+bb43f6,2181989,positive,D,1,0.9934,1,yes,
+bcdd96,2728383,positive,D,0,0.0201,0,no,
+bdc24a,2596519,positive,D,1,0.9199,0,yes,
+c22beb,102775055,positive,D,1,0.9937,1,yes,
+c434f3,2723316,positive,D,1,0.9955,1,yes,
+c494e2,1756179,positive,D,0,0.0029,0,no,
+c4a74c,2198409,positive,D,1,0.9914,1,yes,
+c8bf9e,2613981,positive,D,1,0.9914,1,yes,
+cac02d,2603909,positive,D,1,0.9976,1,yes,
+cd7450,2398804,positive,D,0,0.024,0,no,
+ce3a8e,1381812,positive,D,0,0.0135,0,no,
+ceb991,1189400,positive,D,0,0.0024,0,no,
+cf04d5,2554008,positive,D,1,0.9577,0,silent,
+d848dd,2270576,positive,D,1,0.9902,1,yes,
+da2948,1520263,positive,D,0,0.0984,0,no,
+e02e77,1214753,positive,D,0,0.0075,0,no,
+e042be,1209919,positive,D,0,0.0201,0,no,
+e04a91,2098481,positive,D,1,0.9595,1,yes,
+e3bad7,2614611,positive,D,1,0.9948,1,yes,
+e68ab9,1996891,positive,D,0,0.0029,0,no,
+eac4b6,1381910,positive,D,0,0.0273,0,no,
+ee194c,2739021,positive,D,0,0.0055,0,no,
+f10cd3,1842189,positive,D,0,0.0649,0,no,
+f19a70,102675250,positive,D,0,0.0032,0,no,
+f1ff25,1497612,positive,D,0,0.0184,0,no,
+f36463,1672467,positive,D,0,0.0038,0,no,
+f3f34b,2726185,positive,D,1,0.9988,1,yes,
+f3fc9a,1383242,positive,D,1,0.9982,1,yes,
+f7e9a4,1788652,positive,D,0,0.0123,0,no,
+fe6b3e,1573957,positive,D,1,0.9428,1,yes,
+ff960e,1500698,positive,D,1,0.9902,1,yes,
+2f26c0,11343683,towed,A,1,0.0984,0,ambiguous,"vehicle totaled, frame shattered; towing not stated"
+368c52,11441332,towed,A,1,0.0768,0,ambiguous,"deer hit, car a total loss; towing not stated"
+3d6416,11341224,towed,A,1,0.007,0,silent,accident with airbag injury; nothing on towing or the vehicle's state
+401c3e,11484764,towed,A,1,0.0256,0,silent,rolled into a cement wall; nothing on towing
+41c314,11530693,towed,A,1,0.0188,0,no,hit a curb with a tire blowout but made it home
+4c0985,11318897,towed,A,1,0.0229,0,silent,35 mph crash with injuries; nothing on towing or the vehicle's state
+4d5d08,11352695,towed,A,1,0.0677,0,ambiguous,"drove into a divider, both front tires blown; towing implied, not stated"
+4ec0d5,11367048,towed,A,1,0.0482,0,ambiguous,"front-end collision, car a total loss; towing not stated"
+6e51fc,11564407,towed,A,1,0.0094,0,silent,collided with a bus and three vehicles; nothing on towing
+809d02,11396138,towed,A,1,0.0126,0,silent,accident on interstate; nothing on towing
+855bcb,11397427,towed,A,1,0.0192,0,ambiguous,"truck rolled six times and front crushed; towing implied, not stated"
+ad9c4c,11556312,towed,A,1,0.0572,0,ambiguous,"slammed into rocks, airbags deployed, vehicle released to insurer; towing not stated"
+aeb6ae,11539221,towed,A,1,0.0423,0,ambiguous,car flipped twice onto a guardrail; towing not stated
+cc1deb,11330697,towed,A,1,0.0461,0,silent,tailgate opened while the truck was towing a trailer; vehicle not towed
+ddf4f0,11429149,towed,A,1,0.0101,0,silent,T-bone collision at 40 mph; nothing on towing
+e73d3e,11493391,towed,A,1,0.0079,0,silent,parking-lot collisions; nothing on towing
+e9e1d8,11540323,towed,A,1,0.0105,0,ambiguous,"pushed off the highway into a pole and woods; towing implied, not stated"
+eab464,11387095,towed,A,1,0.0161,0,silent,rear-ended at 50 mph; nothing on towing
+ee8d53,11581926,towed,A,1,0.0082,0,silent,45 mph front-end collision with injuries; nothing on the vehicle's state or towing
+ef240b,11465809,towed,A,1,0.0101,0,silent,car rolled through a metal wall; nothing on towing
+02b416,11617762,towed,B,0,0.9992,1,yes,vehicle was towed to the dealer
+049c5e,11521831,towed,B,0,0.9987,1,yes,car has been towed to a local shop
+0e74f2,11623016,towed,B,0,0.9987,1,yes,had the car towed to the dealership
+146194,11535170,towed,B,0,0.9991,1,yes,car blocked traffic until a tow
+2a38ee,11537562,towed,B,0,0.9945,1,yes,vehicle will be towed to the dealer for repair
+34c3f1,11372937,towed,B,0,0.9989,1,yes,had AAA tow the car home
+39a704,11373009,towed,B,0,0.9989,1,yes,vehicle back at dealer by tow truck
+46a20b,11517334,towed,B,0,0.9969,1,yes,had a friend tow the car home
+48b47b,11588801,towed,B,0,0.9986,1,yes,had it towed to a local repair shop
+5b0048,11513403,towed,B,0,0.9992,1,yes,"crank no start, had to be towed"
+6893e4,11309150,towed,B,0,0.9967,1,yes,towed the vehicle to the mechanic
+7a8561,11475071,towed,B,0,0.9994,1,yes,contact towed the vehicle to the dealer
+9677dd,11581970,towed,B,0,0.9995,1,yes,had to have the vehicle towed per dealership
+a1d9c3,11594112,towed,B,0,0.999,1,yes,had the vehicle towed twice
+a954cf,11311860,towed,B,0,0.9989,1,yes,car had to be towed
+aee5e5,11490011,towed,B,0,0.9977,1,yes,had the vehicle towed to a mechanic
+afd4e0,11483748,towed,B,0,0.9992,1,yes,tow truck towed the vehicle to the dealer
+ca3427,11338886,towed,B,0,0.9991,1,yes,had the car towed home
+ce98c1,11593151,towed,B,0,0.9987,1,yes,towed to the dealership repeatedly
+e8c763,11506272,towed,B,0,0.9859,1,yes,mentions the location the car was towed to
+140028,11615951,towed,C,0,0.3571,1,ambiguous,"engine shut down on the freeway, car taken to dealer; towing implied, not stated"
+78b6fe,11320962,towed,C,0,0.4326,1,ambiguous,vehicle could not be safely towed; doors strapped while transporting it for repair
+93eafc,11612858,towed,C,0,0.2359,1,no,warning lights reset after a wait and the car was driven on
+9d9967,11607938,towed,C,0,0.7559,1,yes,vehicle was scheduled to be towed to the dealer
+a23024,11580242,towed,C,0,0.7877,1,silent,says other owners end up towing; nothing on towing this car
+a4046a,11378493,towed,C,0,0.7118,1,yes,rented a trailer to pull the car home
+a46e1f,11455569,towed,C,1,0.4774,0,yes,motorcycle loaded onto a trailer and taken to a dealer
+09c030,11394732,towed,D,1,0.9987,1,yes,highway patrol towed the vehicle
+0cf21d,11527243,towed,D,0,0.0026,0,silent,blurry backup camera; no towing
+21bcd7,11414433,towed,D,1,0.9994,1,yes,vehicle was towed to a mechanic after the fire
+2d362b,11450185,towed,D,0,0.0021,0,silent,airbag warning light; no towing
+30ab5c,11447131,towed,D,1,0.999,1,yes,vehicle was towed to the dealer
+30d19d,11544854,towed,D,0,0.0103,0,no,drove the car to the dealership
+392bdf,11440217,towed,D,1,0.9995,1,yes,vehicle was towed to the residence
+5fee6e,11320246,towed,D,0,0.0086,0,silent,engine problem caught by a shop before any failure; no towing mentioned
+600789,11627669,towed,D,0,0.0086,0,silent,"hesitation; taken to a mechanic, no towing mentioned"
+6105c9,11444462,towed,D,1,0.9992,1,yes,vehicle was towed to the residence and to a mechanic
+cbe77c,11486391,towed,D,1,0.9993,1,yes,vehicle was towed to the residence
+d49261,11587194,towed,D,0,0.0063,0,silent,"airbag warning light; taken to a mechanic, no towing mentioned"
+d5997e,11575338,towed,D,1,0.9987,1,yes,vehicle was towed to the body shop
+d7ce2e,11535090,towed,D,1,0.9992,1,yes,vehicle was towed to the dealer
+eb4689,11526006,towed,D,0,0.0042,0,silent,liftgate bruised owner's head; nothing on towing
+ec4534,11542463,towed,D,0,0.0034,0,silent,doors open while driving; no towing
+efc2d7,11573304,towed,D,0,0.0086,0,silent,"fuel smell, ignition sticks; no towing"
+efd1c2,11493087,towed,D,1,0.9994,1,yes,vehicle was towed to the dealer
+f3419b,11389463,towed,D,0,0.0201,0,ambiguous,engine disintegrated and was replaced; towing not stated but vehicle presumably undrivable
+f9e9f0,11528087,towed,D,1,0.9993,1,yes,vehicle was towed to a mechanic
