@@ -29,7 +29,9 @@ make data-check                                               # the files match 
 make check                                                    # regenerate the paper's files in out/, compare with paper/
 ```
 
-`make check` takes about ten seconds. It prints `identical to the paper: 515 macros, 23 tables, 4 figures`.
+`make check` takes about ten seconds. It prints `identical to the paper: 515 macros, 23 tables, 5 figures`. It
+compares the data each figure plots, not the PDFs; drawing Figure 1 itself needs `pdflatex` with the `libertine` and
+`newtx` packages, as the paper does, and without them `make check` says it skipped that drawing.
 
 To rerun the analyses themselves from the recordings:
 
@@ -63,11 +65,11 @@ Every target refuses network connections other than to this machine (`maint/offl
 
 ## What was checked
 
-All checks ran offline on 17 November 2026.
+All checks ran offline on 17 November 2026; `make check` ran again on 1 December 2026, when Figure 1 was added.
 
 | Check | Result |
 |---|---|
-| Paper's numbers, tables and figure data from the shipped result files (`make check`) | identical: 515 macros, 23 tables, the data of 4 figures |
+| Paper's numbers, tables and figure data from the shipped result files (`make check`) | identical: 515 macros, 23 tables, the data of 5 figures |
 | `decide.bench_eval --tier s --domains vehicles`, from the recordings | 592,180 rows; all but 6 identical, then `make check` identical |
 | `decide.bench_eval --tier s --domains movies products`, on the rebuilt databases | 423,715 and 224,100 rows; every value identical |
 | `decide.band`, `decide.dependence` | identical |

@@ -1401,8 +1401,9 @@ def bench_stats(n: Numbers, R: str) -> None:
 
 # ---- E4: SemBench text queries -------------------------------------------------------------------------------------
 def sem_name(q: str) -> str:
-    """SemBench's Movie Q1-Q9 and Cars Q1, Q4 as M1-M9, C1, C4, so they do not collide with the study's Q1-Q4."""
-    return "C" + q.split("Q")[1] if q.startswith("Cars") else "M" + q[1:]
+    """SemBench's queries as the paper writes them, scenario first (Movie~Q1, Cars~Q4), so that they do not read as
+    the study's research questions Q1-Q4."""
+    return q.replace(" ", "~") if q.startswith("Cars") else "Movie~" + q
 
 
 def sembench(n: Numbers, R: str) -> None:
@@ -2175,7 +2176,7 @@ def sembench_headline(n: Numbers, R: str) -> None:
     n.add("SemHdQueries", str(len(W)), len(W), src, "SemBench text queries expressible as decisions, run with every engine")
     n.add("SemHdCompared", str(m), m, src, "of those, queries with a gpt-oss-120b answer")
     n.add("SemHdComplete", "yes" if m == len(W) else "no", m == len(W), src, "gpt-oss-120b answered every query")
-    short = lambda q: q.replace("E-com", "E-com").replace(" Q", "~")
+    short = lambda q: q.replace(" Q", "~Q")     # Movie~Q1, E-com~Q5, MMQA~Q3a, as sem_name writes them
     ask = {}     # query -> (kind of decision, SemBench's metric), for the appendix table
     for q in W.index:
         h = H.loc[q]
@@ -2236,7 +2237,7 @@ def sembench_headline(n: Numbers, R: str) -> None:
         body.append(row(short(q), [W.loc[q, f"{e} $"] for e in t1], [W.loc[q, f"{e} quality"] for e in t1],
                         [W.loc[q, f"{e} wall s"] for e in t1]))
     body.append("\\midrule")
-    body.append(row("Avg", [float(W.loc[sel, f"{e} $"].mean()) for e in t1],
+    body.append(row("Mean", [float(W.loc[sel, f"{e} $"].mean()) for e in t1],
                     [float(W.loc[sel, f"{e} quality"].mean()) for e in t1], [float(W.loc[sel, f"{e} wall s"].mean()) for e in t1]))
     n.table("semsum", "\n".join(body) + "\n")
     rc = float(W.loc[sel, f"{G} $"].sum() / W.loc[sel, "elephant-1 $"].sum())

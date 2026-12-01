@@ -20,7 +20,6 @@ ROOT = Path(__file__).resolve().parents[1]
 R = str(ROOT / "study" / "results")
 
 TABLES = {  # generated table -> (label, where, caption)
-    "semsum": ("tab:semsum", "Introduction", "SemBench queries that decision questions answer: quality and cost per query"),
     "ceilings": ("tab:ceilings", "DecideBench", "Gold ceilings on tier S from the text reference"),
     "calibration": ("tab:calibration", "Q1: Calibration from Few Labels", "Calibration of the decision models over the labeled suites"),
     "engines": ("tab:engines", "Q2: Decision Models Against LLMs", "Every decider on DecideBench tier S as an engine with its best rule (25 label draws)"),
@@ -36,6 +35,7 @@ TABLES = {  # generated table -> (label, where, caption)
     "textcells": ("tab:textcells", "Appendix: Engines Against the Text Reference", "Movies decisions against both references"),
     "benchtext": ("tab:benchtext", "Appendix: Engines Against the Text Reference", "The per-template table against the text reference"),
     "sembench": ("tab:sembench", "Appendix: SemBench Queries", "SemBench text queries against SemBench's human gold"),
+    "semsum": ("tab:semsum", "Appendix: SemBench Queries", "The values of Figure 1: SemBench queries on which elephant-1 matches or beats gpt-oss-120b"),
     "semwide": ("tab:semwide", "Appendix: SemBench Queries", "Every SemBench query that decision questions can answer, without labels"),
     "census": ("tab:census", "Appendix: SemBench Queries", "Lineage shapes of semantic-query benchmarks"),
     "escllm": ("tab:escllm", "Appendix: Escalation and Cost Details", "Escalation to every LLM variant on the 13 queries"),
@@ -45,6 +45,8 @@ TABLES = {  # generated table -> (label, where, caption)
     "postcutoff": ("tab:postcutoff", "Appendix: Complaints Received After the Models' Release", "Complaints received after the models' release"),
 }
 FIGURES = {  # make_figures.py function -> (file, label, where, caption, inputs)
+    "fig_sembench": ("sembench", "fig:semsum", "Introduction", "SemBench queries on which elephant-1 matches or beats gpt-oss-120b without labels: quality, cost and time per query",
+                     ["rev1/sembench_headline/wide.csv", "rev1/sembench_headline/headline.csv"]),
     "fig_references": ("references", "fig:references", "Q2: Decision Models Against LLMs", "Answer error of every engine under each reference",
                        ["rev1/textref/table6.csv"]),
     "fig_escalation": ("escalation", "fig:escalation", "Q3: Escalation to an LLM", "Escalation on tier S (query-aware selection, late rule)",
