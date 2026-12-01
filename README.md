@@ -1,7 +1,7 @@
 # Decision models in semantic query engines: the study's reproduction package
 
 This package reproduces the experimental study "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision
-Models". It holds:
+Models". The paper, with Appendices A–J, is [docs/paper-extended.pdf](docs/paper-extended.pdf). This package holds:
 
 - the recorded decisions of every model the study ran;
 - the study's analysis code, which turns those recordings into result files;
@@ -49,6 +49,7 @@ Every target refuses network connections other than to this machine (`maint/offl
 
 | Path | Contents |
 |---|---|
+| `docs/paper-extended.pdf` | The paper with Appendices A–J |
 | `paper/` | The paper's generated files: `numbers.tex` and `numbers.json` (every number in the text, with its source and definition), `tables/gen/*.tex`, and the figures with their plotted data |
 | `analysis/` | The paper's generators (`make_numbers.py`, `make_figures.py`), `verify.py` and `replay.py` |
 | `study/decide/` | The study's code: domain builders, benchmark generation, recording drivers and every offline analysis |
